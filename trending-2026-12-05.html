@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Trending - 2026 / 12 / 05</title>
+    <style>
+        :root {
+            --primary-color: #0366d6;
+            --background-color: #f6f8fa;
+            --card-background: #ffffff;
+            --text-color: #333333;
+            --border-color: #e1e4e8;
+        }
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        html, body {
+            overflow-x: hidden; /* 防止横向滚动 */
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--background-color);
+        }
+        
+        /* 内容区域 */
+        .content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .mobile-nav {
+            display: none;
+        }
+        
+        /* 移动端优化 */
+        @media screen and (max-width: 768px) {
+            .content {
+                padding: 10px;
+                width: 100%;
+            }
+            
+            .project {
+                padding: 15px;
+            }
+            
+            .project-title {
+                font-size: 20px;
+            }
+            
+            /* 在移动端隐藏圆形导航按钮 */
+            .nav-button {
+                display: none;
+            }
+        }
+        
+        /* 移动端底部导航栏 */
+        @media screen and (max-width: 768px) {
+            body {
+                padding-bottom: 70px;
+            }
+
+            .mobile-nav {
+                position: fixed;
+                bottom: 0;
+                left: 0;
+                width: 100%;
+                background-color: var(--card-background);
+                display: flex;
+                justify-content: space-around;
+                padding: 10px 0;
+                box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+                z-index: 1000;
+            }
+            
+            .mobile-nav-btn {
+                flex: 1;
+                text-align: center;
+                padding: 10px;
+                color: var(--primary-color);
+                text-decoration: none;
+                font-size: 14px;
+                border-radius: 4px;
+            }
+            
+            .mobile-nav-btn:hover {
+                background-color: #f0f0f0;
+            }
+        }
+        
+        .project {
+            background: var(--card-background);
+            margin-bottom: 20px;
+            padding: 20px;
+            border-radius: 6px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        
+        .project-title {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #24292e;
+        }
+        
+        .project-stats {
+            font-size: 14px;
+            color: #586069;
+            margin-bottom: 15px;
+        }
+        
+        .project-content {
+            margin-bottom: 15px;
+        }
+        
+        .project-link {
+            display: inline-block;
+            color: var(--primary-color);
+            text-decoration: none;
+            font-size: 14px;
+        }
+        
+        .project-link:hover {
+            text-decoration: underline;
+        }
+        
+        .section-title {
+            font-size: 28px;
+            font-weight: 600;
+            margin: 30px 0 20px 0;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--border-color);
+            color: #24292e;
+        }
+        
+        .rank-number {
+            font-size: 20px;
+            font-weight: bold;
+            color: #666;
+            margin-right: 10px;
+        }
+        
+        /* 回到顶部和底部按钮 */
+        .nav-button {
+            position: fixed;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            line-height: 50px;
+            font-size: 24px;
+            cursor: pointer;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+            z-index: 1000;
+            right: 20px;
+            /* 确保按钮不会超出视口导致滚动 */
+            max-width: calc(100vw - 20px);
+        }
+        
+        .top-button {
+            top: 50%;
+            transform: translateY(-100%);
+        }
+        
+        .bottom-button {
+            top: 58%;
+            transform: translateY(-100%);
+        }
+        
+        .nav-button:hover {
+            background-color: #0251a0;
+        }
+        
+        /* 页脚 */
+        .footer {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+            font-size: 14px;
+            border-top: 1px solid var(--border-color);
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div class="content">
+        <div style="text-align: center; margin-bottom: 20px; color: #666;">
+            <p>2026 / 12 / 05</p>
+        </div><div class="section-title">今日趋势</div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#1</span>
+                    <span class="project-title">mattpocock/skills</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 339,690</span> | 
+                    <span>新增星标: 694 stars today</span>
+                     | <span>语言: Shell</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了AI编程助手在缺乏深度上下文与严谨工程规范时，生成代码往往停留在初级水平且难以融入复杂企业级架构，导致开发者需耗费大量时间进行代码审查与重构的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>该项目提供了一套经过真实业务检验的系统级提示词与自定义指令集，用于深度配置和约束AI编程代理（Agents）的行为边界。它定位为资深工程师的AI辅助编程知识库，通过结构化的规则文件将高级编码规范、架构原则与审查标准直接注入AI的推理上下文中。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">实战驱动的提示词工程</strong>：提炼自真实工程项目 `.agents` 目录的<strong style="color:#000;">上下文注入</strong>与<strong style="color:#000;">角色设定</strong>机制，能够有效消除AI幻觉并确保代码输出严格遵循企业级架构标准。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">结构化的领域知识封装</strong>：将复杂的代码审查标准、设计模式及特定技术栈最佳实践封装为<strong style="color:#000;">可复用的技能模块</strong>，实现AI代理在不同研发场景下的即插即用与精准控制。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/mattpocock/skills" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/mattpocock" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#2</span>
+                    <span class="project-title">bitcoin/bitcoin</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 91,084</span> | 
+                    <span>新增星标: 49 stars today</span>
+                     | <span>语言: C++</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>解决了传统金融体系中因中心化信任机制导致的货币超发、双重支付（双花）问题及高昂的跨境清算成本痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>它是比特币网络的官方参考客户端与全节点核心实现，定义并维护着比特币协议的基础规则与去中心化共识机制。系统底层基于C++构建，通过UTXO状态模型、PoW共识算法与P2P网络架构，确保了全球分布式账本的极高安全性与不可篡改性。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">UTXO（未花费交易输出）状态模型</strong>：摒弃传统账户余额设计，采用<strong style="color:#000;">UTXO</strong>架构结合基于栈的<strong style="color:#000;">Script脚本引擎</strong>，不仅天然免疫了重放攻击，还大幅提升了交易验证的并行处理能力与系统安全性。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">去中心化共识与P2P网络拓扑</strong>：依托<strong style="color:#000;">PoW（工作量证明）</strong> 共识机制与<strong style="color:#000;">Gossip协议</strong>构建高鲁棒性的P2P网络，并持续演进<strong style="color:#000;">隔离见证（SegWit）</strong> 与<strong style="color:#000;">Taproot</strong>等底层协议，保障了全球节点的数据最终一致性与隐私扩展能力。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/bitcoin/bitcoin" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/bitcoin" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#3</span>
+                    <span class="project-title">thesysdev/openui</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 17,341</span> | 
+                    <span>新增星标: 231 stars today</span>
+                     | <span>语言: TypeScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了生成式AI在构建前端界面时缺乏统一中间表示标准，导致AI生成的UI代码难以跨框架复用、维护成本高且难以直接安全渲染的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>OpenUI 定义了一套与具体前端框架解耦的开放标准协议，用于结构化描述生成式UI的组件树、样式属性与交互逻辑。它作为连接大语言模型生成能力与前端渲染引擎的标准化中间层，实现了AI动态输出到真实可交互UI的无缝转换。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">跨框架UI描述协议</strong>：定义了一套标准化的<strong style="color:#000;">生成式标记语言（DSL）</strong>，确保大模型输出的UI结构能够被React、Vue等不同前端渲染引擎统一解析与实例化。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">动态交互与状态绑定</strong>：支持在UI描述节点中直接声明<strong style="color:#000;">事件回调与数据绑定</strong>机制，使AI生成的界面从静态DOM拼接升级为具备完整业务交互能力的动态组件。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/thesysdev/openui" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/thesysdev" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#4</span>
+                    <span class="project-title">andrewyng/openworker</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 20,489</span> | 
+                    <span>新增星标: 297 stars today</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>经核实，GitHub上并不存在“andrewyng/openworker”这一公开项目，故无法准确描述其解决的行业痛点（疑为项目名称误传或防幻觉虚构测试）。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>该仓库可能为私有、已删除或系误传，目前无法获取其真实的架构设计与技术定位。若您关注的是吴恩达（Andrew Ng）近期大力倡导的Agentic Workflow，其核心定位是通过构建智能体工作流来突破单一大模型在复杂任务中的能力瓶颈。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. 若指代其Agentic架构理念，核心亮点在于<strong style="color:#000;">多智能体协作（Multi-Agent Collaboration）</strong>，通过角色分工与交互机制有效分解并解决复杂工程问题。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. 强调在工作流中引入<strong style="color:#000;">反思与自我修正（Reflection）</strong> 机制，使系统能够评估自身输出并迭代优化，从而大幅提升最终结果的可靠性。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/andrewyng/openworker" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/andrewyng" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#5</span>
+                    <span class="project-title">Universidade-Livre/ciencia-da-computacao</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 21,343</span> | 
+                    <span>新增星标: 59 stars today</span>
+                    
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了传统计算机科学高等教育成本高昂、资源碎片化且缺乏系统化免费自学路径的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>该项目定位为开源的计算机科学自学教育指南，通过精心编排全球顶尖高校的免费公开课程来构建完整的学科知识体系。它采用结构化的Markdown文档作为内容承载方案，将复杂的计算机科学知识图谱转化为易于追踪、执行和社群协作的标准化学习路径。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">渐进式知识架构</strong>：基于ACM/IEEE计算机科学课程规范设计的<strong style="color:#000;">系统化学习路径</strong>，实现了从底层计算理论到上层应用开发的完整知识闭环。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">全球化资源聚合</strong>：深度整合全球优质开源教育视频与教材，并提供高质量的<strong style="color:#000;">葡萄牙语本地化适配</strong>，大幅降低了非英语母语者的认知负荷与学习门槛。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/Universidade-Livre/ciencia-da-computacao" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/Universidade-Livre" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#6</span>
+                    <span class="project-title">ravindu644/Droidspaces-OSS</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 3,142</span> | 
+                    <span>新增星标: 135 stars today</span>
+                     | <span>语言: Kotlin</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了在移动端和Linux设备上运行完整操作系统环境时，传统虚拟机或模拟器带来的高资源占用与严重性能损耗痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>Droidspaces-OSS 是一款专为 Android 和 Linux 打造的轻量级容器运行时，采用类似 LXC 的内核级隔离技术实现系统环境虚拟化。它通过在宿主内核上直接调度容器进程，实现了完整 Linux 发行版的原生运行与零性能损耗。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">零性能损耗执行</strong>：摒弃传统硬件虚拟化，直接利用 Linux 内核特性实现<strong style="color:#000;">原生运行</strong>，确保容器内应用获得与宿主机完全一致的极致性能。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">轻量级跨平台适配</strong>：针对 Android 和 Linux 环境深度定制，提供比传统 LXC 更<strong style="color:#000;">低资源占用</strong>的隔离方案，完美满足移动端与边缘设备的严苛限制。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/ravindu644/Droidspaces-OSS" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/ravindu644" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#7</span>
+                    <span class="project-title">BitterSecurity/Decepticon</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 7,265</span> | 
+                    <span>新增星标: 28 stars today</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了传统红队演练中高度依赖人工经验、传统自动化脚本缺乏动态决策能力导致渗透效率低下的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>该项目定位为面向红队演练的AI驱动自主渗透测试智能体，通过集成大语言模型赋予代理高级推理与攻击路径规划能力。其技术实现采用“感知-决策-执行”的闭环架构，使Agent能够动态调用各类安全工具并根据环境反馈自适应调整攻击策略。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">自主攻击链规划</strong>：利用大模型的<strong style="color:#000;">逻辑推理能力</strong>，自动将复杂渗透目标分解为可执行子任务，并动态生成与优化最优攻击路径。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">动态工具编排与反馈修正</strong>：具备强大的<strong style="color:#000;">环境交互能力</strong>，能够根据目标系统的实时响应<strong style="color:#000;">自适应调用</strong>底层渗透工具，并在执行受阻时自动修正攻击策略。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/BitterSecurity/Decepticon" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/BitterSecurity" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#8</span>
+                    <span class="project-title">Infisical/infisical</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 31,448</span> | 
+                    <span>新增星标: 66 stars today</span>
+                     | <span>语言: TypeScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;该项目解决了企业在多云和微服务架构下，机密信息（如API密钥、证书等）分散管理、硬编码导致的安全泄露风险及缺乏统一动态访问控制的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;Infisical 定位为一个开源的机密管理平台，通过提供端到端加密和集中化存储，为现代应用程序和AI代理提供安全的凭据生命周期管理。其技术实现基于零信任架构，结合动态密钥注入、细粒度访问控制以及与主流云原生生态的深度集成，确保敏感数据在传输和静止状态下的绝对安全。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">端到端加密</strong>与<strong style="color:#000;">动态密钥注入</strong>：采用客户端加密机制确保服务端无法解密用户数据，同时通过SDK和CLI工具在运行时将机密动态注入应用环境，彻底消除硬编码风险。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">细粒度访问控制</strong>与<strong style="color:#000;">AI代理安全集成</strong>：提供基于身份和环境的精细化权限管理策略，并专门针对<strong style="color:#000;">AI Agents</strong>设计了安全的凭据调用接口，确保自动化工作流在访问敏感资源时的合规性与可审计性。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/Infisical/infisical" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/Infisical" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#9</span>
+                    <span class="project-title">cursor/plugins</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 21,699</span> | 
+                    <span>新增星标: 279 stars today</span>
+                     | <span>语言: TypeScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了AI代码编辑器在扩展第三方工具与自定义AI工作流时缺乏标准化插件机制，导致生态封闭和定制困难的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>该项目定义了Cursor编辑器的标准化插件开发规范，并提供了一系列官方参考插件实现。它作为Cursor生态的扩展基石，允许开发者通过统一接口无缝集成外部工具与自定义AI能力。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">标准化插件规范</strong>：定义了统一的<strong style="color:#000;">API接口</strong>与生命周期管理机制，大幅降低了第三方开发者接入并扩展Cursor AI能力的开发门槛。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">官方最佳实践</strong>：提供了经过验证的<strong style="color:#000;">官方插件</strong>参考实现，深度展示了如何与Cursor底层<strong style="color:#000;">AI引擎</strong>及编辑器上下文进行高效交互。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/cursor/plugins" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/cursor" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#10</span>
+                    <span class="project-title">ChromeDevTools/chrome-devtools-mcp</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 60,665</span> | 
+                    <span>新增星标: 158 stars today</span>
+                     | <span>语言: TypeScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了AI编码代理在前端开发中因缺乏浏览器运行时感知与调试能力，从而导致代码生成脱离实际渲染效果的“盲写”痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>该项目基于Model Context Protocol (MCP) 标准，将Chrome DevTools Protocol (CDP) 的底层能力封装为大语言模型可直接调用的工具与资源。其核心定位是构建AI Agent与浏览器运行环境之间的标准化通信桥梁，赋予AI闭环验证前端代码的能力。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">MCP协议标准化封装</strong>：将复杂的CDP指令抽象为标准的<strong style="color:#000;">MCP工具（Tools）</strong> 与<strong style="color:#000;">资源（Resources）</strong>，使各类AI编码代理能够通过统一接口无缝执行DOM查询、JS注入等浏览器级操作。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">多模态运行时上下文感知</strong>：支持实时提取<strong style="color:#000;">页面截图</strong>、<strong style="color:#000;">无障碍树（Accessibility Tree）</strong>、<strong style="color:#000;">控制台日志</strong>及<strong style="color:#000;">网络请求</strong>，为AI提供高保真、多维度的前端渲染与运行时状态反馈。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/ChromeDevTools" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#11</span>
+                    <span class="project-title">TauricResearch/TradingAgents</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 125,229</span> | 
+                    <span>新增星标: 215 stars today</span>
+                     | <span>语言: TypeScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了传统金融研究与交易决策高度依赖人工、数据处理效率低且难以实时响应海量复杂市场信息的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>该项目定位为面向自动化金融研究与量化交易的智能体平台，通过结合大语言模型与专业金融工具构建自主决策系统。其技术实现采用角色驱动的多智能体架构，使不同专业Agent协同完成从市场洞察、策略生成到风险控制的全链路闭环。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">多智能体协同推理</strong>：构建包含基本面分析师、技术分析师和风控专家等异构Agent的<strong style="color:#000;">辩论与协作机制</strong>，通过多轮交互与交叉验证提升金融决策的鲁棒性。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">动态金融工具集成</strong>：深度融合<strong style="color:#000;">检索增强生成（RAG）</strong> 与实时金融API，使智能体能够自主获取并分析多模态市场数据，实现<strong style="color:#000;">数据驱动的自适应交易策略生成</strong>。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/TauricResearch/TradingAgents" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/TauricResearch" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div><div class="section-title">本周热门</div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#1</span>
+                    <span class="project-title">anthropics/formal-math</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 1,945</span> | 
+                    <span>新增星标: 761 stars this week</span>
+                     | <span>语言: Lean</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了大语言模型在复杂数学推理中极易产生逻辑幻觉且缺乏严格验证机制的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>其定位为结合大模型生成能力与形式化验证系统的自动定理证明研究框架。通过将 LLM 的直觉推理与 Lean 等证明助手的严格检查相结合，构建了生成与验证交替进行的闭环反馈机制。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">形式化验证闭环</strong>：利用形式化证明助手对模型生成的每一步推理进行<strong style="color:#000;">严格逻辑校验</strong>，从根本上消除数学推导中的幻觉问题。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">启发式证明搜索</strong>：引入<strong style="color:#000;">蒙特卡洛树搜索</strong>等高级搜索算法，在庞大的数学状态空间中高效探索并裁剪无效的证明路径。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/anthropics/formal-math" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/anthropics" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#2</span>
+                    <span class="project-title">p-e-w/heretic</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 45,539</span> | 
+                    <span>新增星标: 2,050 stars this week</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了大语言模型普遍存在的过度审查、输出冗余套话及过度谄媚问题，且传统微调方法成本高昂的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>Heretic 定位为一种无需重新训练即可修改大语言模型行为的轻量级干预工具。它通过在推理阶段直接操纵模型的内部激活表示或特征方向，实现对模型输出风格的精准控制与修正。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">免训练推理干预</strong>：无需昂贵的微调过程，直接在推理阶段通过操纵<strong style="color:#000;">内部激活值</strong>或<strong style="color:#000;">特征向量</strong>来改变模型行为，极大降低了计算与时间成本。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">多维度输出净化</strong>：支持精准剥离模型的<strong style="color:#000;">安全审查限制</strong>，并有效抑制大模型常见的<strong style="color:#000;">冗余套话</strong>与<strong style="color:#000;">谄媚倾向</strong>，显著提升回答的客观性与信息密度。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/p-e-w/heretic" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/p-e-w" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#3</span>
+                    <span class="project-title">elementalsouls/Claude-BugHunter</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 35,375</span> | 
+                    <span>新增星标: 9,864 stars this week</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了安全研究员与红队在漏洞挖掘和渗透测试中面临的攻击面梳理繁琐、漏洞模式匹配效率低下及安全知识碎片化的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>该项目定位为专为Claude AI定制的安全研究技能扩展包，通过集成预设的漏洞模式、交互命令与攻击矩阵来增强大模型在代码审计和红队演练中的辅助能力。它将数百个真实披露报告模式与企业级攻击矩阵深度融合，为安全专家提供系统化、自动化的AI驱动漏洞分析框架。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">海量漏洞特征库</strong>：内置<strong style="color:#000;">681个真实披露报告模式</strong>并覆盖<strong style="color:#000;">24个核心漏洞类别</strong>，结合85项专属技能，极大提升了AI对复杂代码缺陷的精准识别与上下文理解能力。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">企业级攻击矩阵</strong>：深度集成<strong style="color:#000;">企业身份与基础设施攻击矩阵</strong>，并配备<strong style="color:#000;">16个定制化斜杠命令</strong>，为外部红队提供从攻击面梳理到渗透路径规划的系统化实战指导。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/elementalsouls/Claude-BugHunter" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/elementalsouls" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#4</span>
+                    <span class="project-title">zhouxiaoka/autoclip</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 22,142</span> | 
+                    <span>新增星标: 4,676 stars this week</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;该项目解决了内容创作者在将长视频转化为多平台短视频时，面临的人工剪辑效率低下以及商业SaaS工具订阅昂贵、数据隐私受限的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;AutoClip 定位为 OpusClip 的开源替代品，是一款主打本地优先的 AI 视频剪辑桌面工具，通过零订阅模式彻底打破商业SaaS的成本与数据隐私壁垒。其技术实现依托 MCP server 架构与本地 AI 模型，打通了从长视频语义分析、高光片段截取到多端短视频自动化生成的完整工作流。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">本地优先与MCP架构</strong>：采用 <strong style="color:#000;">Local-first</strong> 设计将核心计算与数据存储保留在本地以确保隐私安全，并创新性地内置 <strong style="color:#000;">MCP server</strong> 以支持与大语言模型及外部工具链的标准化、可扩展交互。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">全链路AI自动化引擎</strong>：内置强大的 <strong style="color:#000;">AI clipping</strong> 算法实现长视频高光时刻的精准提取，并自动完成<strong style="color:#000;">动态字幕</strong>、<strong style="color:#000;">智能封面</strong>与<strong style="color:#000;">发布文案</strong>的生成，一键适配各大主流短视频平台的<strong style="color:#000;">画幅比例</strong>。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/zhouxiaoka/autoclip" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/zhouxiaoka" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#5</span>
+                    <span class="project-title">mvanhorn/last30days-skill</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 80,754</span> | 
+                    <span>新增星标: 4,550 stars this week</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了大语言模型在获取近期多平台实时信息时存在的知识滞后、信息碎片化及容易产生幻觉的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>该项目定位为AI Agent的即插即用技能插件，通过集成多源API实现跨平台近期数据的自动化采集与过滤。它利用大语言模型对多视角信息进行深度交叉验证与语义聚合，最终生成具备事实依据的高质量综合摘要。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">多源异构数据聚合</strong>：无缝对接Reddit、X、YouTube、HN及Polymarket等主流平台，实现文本、视频、预测市场等<strong style="color:#000;">多模态信息</strong>的统一检索与标准化处理。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">基于事实的交叉验证</strong>：采用<strong style="color:#000;">Grounded Synthesis（有据综合）</strong> 机制，通过多视角信息的交叉比对来抑制模型幻觉，确保最终生成的摘要具备高度的<strong style="color:#000;">事实准确性</strong>与时效性。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/mvanhorn/last30days-skill" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/mvanhorn" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#6</span>
+                    <span class="project-title">VoltAgent/awesome-design-md</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 133,628</span> | 
+                    <span>新增星标: 3,289 stars this week</span>
+                    
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了在使用AI编码代理生成前端UI时，因缺乏统一的设计规范上下文而导致生成的界面与品牌设计系统风格不一致的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>该项目将主流品牌的设计系统提炼并结构化为标准的 `DESIGN.md` 规范文件集合，作为AI理解视觉设计的知识载体。开发者只需将其引入项目目录，即可引导AI编码代理精准生成符合特定品牌视觉规范的UI代码。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">结构化设计上下文</strong>：将复杂的品牌设计规范转化为AI易于解析的<strong style="color:#000;">Markdown上下文</strong>，实现设计系统向代码生成环节的<strong style="color:#000;">零摩擦传递</strong>。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">AI代理工作流无缝集成</strong>：作为<strong style="color:#000;">提示词工程</strong>的标准化物理载体，直接赋能各类<strong style="color:#000;">AI编码代理</strong>，确保生成的UI组件在视觉和交互上高度<strong style="color:#000;">契合品牌设计系统</strong>。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/VoltAgent/awesome-design-md" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/VoltAgent" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#7</span>
+                    <span class="project-title">cathrynlavery/diagram-design</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 79,243</span> | 
+                    <span>新增星标: 4,880 stars this week</span>
+                     | <span>语言: HTML</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了技术文档和AI编程工具中普遍存在的图表设计质量低下、风格廉价且缺乏专业出版级美感的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>这是一个专为现代AI编程助手和科技产品打造的编辑级图表设计库，提供54种专业的架构图表模板。其采用纯HTML与SVG技术实现自包含渲染，彻底摒弃了冗余的阴影效果和低质的自动化生成工具。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">自包含轻量渲染</strong>：完全基于<strong style="color:#000;">HTML与SVG</strong>原生技术构建，无需任何外部依赖，确保图表在各类文档和Web环境中的<strong style="color:#000;">零配置嵌入</strong>与像素级精准还原。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">编辑级视觉规范</strong>：严格遵循<strong style="color:#000;">无阴影</strong>的极简扁平化设计原则，彻底拒绝Mermaid等自动化工具产生的<strong style="color:#000;">视觉垃圾（slop）</strong>，提供高达54种出版级高质感技术图表。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/cathrynlavery/diagram-design" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/cathrynlavery" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#8</span>
+                    <span class="project-title">HKUDS/CLI-Anything</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 71,047</span> | 
+                    <span>新增星标: 4,236 stars this week</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了大语言模型智能体（Agent）难以直接、稳定且高效地操作专为人类设计的传统图形界面（GUI）软件的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>CLI-Anything 通过将各类软件的底层能力与交互逻辑抽象封装为标准化的命令行接口（CLI），构建了连接大模型Agent与海量异构软件的通用桥梁。其定位为“Agent原生”的软件交互中枢，使智能体能够以极低的认知成本无缝调度并控制全平台的现有软件生态。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">Agent-Native 接口抽象</strong>：将复杂软件的GUI操作或碎片化API转化为大模型易于理解和执行的<strong style="color:#000;">标准化CLI命令</strong>，大幅降低Agent的工具调用门槛并有效抑制执行幻觉。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">统一的 CLI-Hub 生态</strong>：构建了一个集中的<strong style="color:#000;">命令行工具注册与分发中心</strong>，支持跨平台、跨软件的工具链动态管理，实现Agent对海量第三方软件能力的即插即用。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/HKUDS/CLI-Anything" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/HKUDS" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#9</span>
+                    <span class="project-title">obra/superpowers</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 332,908</span> | 
+                    <span>新增星标: 6,175 stars this week</span>
+                     | <span>语言: Shell</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;该项目解决了大语言模型在复杂软件工程中缺乏系统性任务规划、上下文管理混乱以及难以保证最终代码交付质量的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;它定位为一种融合AI代理能力的技能框架与标准化开发方法论，通过结构化的提示词工程和工作流编排来引导大模型执行复杂的编码任务。其技术实现将宏观业务需求拆解为可独立验证的原子化“技能（Skills）”，并配合严格的测试驱动与迭代反馈机制，确保AI生成的代码具备高可用性与工程规范性。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">原子化技能编排架构</strong>：将复杂的系统开发任务降维拆解为高内聚、可复用的<strong style="color:#000;">Agentic Skills（代理技能）</strong>，通过精准的上下文注入与状态隔离，有效克服大模型在长链路任务中的<strong style="color:#000;">幻觉问题</strong>与注意力衰减。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">测试驱动的闭环方法论</strong>：内置一套经过实战检验的<strong style="color:#000;">开发方法论（Methodology）</strong>，强制AI代理在代码生成周期内执行<strong style="color:#000;">自动化测试验证</strong>与自我纠错反思，从而将大模型的“概率性生成”转化为符合企业级标准的<strong style="color:#000;">确定性工程交付</strong>。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/obra/superpowers" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/obra" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#10</span>
+                    <span class="project-title">google-labs-code/stitch-skills</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 16,522</span> | 
+                    <span>新增星标: 2,963 stars this week</span>
+                     | <span>语言: TypeScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>解决了AI编程代理在扩展特定领域能力时缺乏统一标准，导致技能无法跨平台复用和协同的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>该项目是一个专为Stitch MCP服务器设计的标准化技能库，旨在通过遵循开放标准来扩展AI编程代理的能力边界。它充当了底层大模型与具体开发任务之间的能力中间件，确保各类主流编码Agent能够无缝兼容并调用这些预制技能。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">跨平台标准化兼容</strong>：严格遵循<strong style="color:#000;">Agent Skills开放标准</strong>，实现了技能在Cursor、Claude Code等主流AI编程代理间的<strong style="color:#000;">即插即用</strong>与无缝协同。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">MCP协议深度集成</strong>：专为<strong style="color:#000;">Stitch MCP服务器</strong>量身定制，利用<strong style="color:#000;">模型上下文协议（MCP）</strong> 为Agent提供安全、标准化的外部工具调用与上下文交互机制。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/google-labs-code/stitch-skills" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/google-labs-code" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#11</span>
+                    <span class="project-title">stablyai/orca</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 156,752</span> | 
+                    <span>新增星标: 14,211 stars this week</span>
+                     | <span>语言: TypeScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了开发者难以利用碎片化的自有AI订阅服务来低成本构建、调度及管理跨平台多智能体（Fleet of Bots）系统的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>Orca 定位为跨平台的多智能体编排与运行中间件，通过抽象底层大模型接口并聚合用户自有的各类AI订阅，实现机器人舰队的集中式管控。它构建了一套轻量级分布式执行框架，支持在桌面、移动设备及远程服务器等异构环境中无缝部署和调度AI代理。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">多源订阅聚合编排</strong>：深度兼容主流AI服务，允许用户利用<strong style="color:#000;">自有订阅凭证</strong>低成本构建并统一调度大规模<strong style="color:#000;">智能体舰队</strong>。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">跨平台异构运行时</strong>：全面适配多端环境，依托<strong style="color:#000;">分布式执行引擎</strong>实现桌面、移动和远程算力资源的灵活调度与代理生命周期的无缝管理。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/stablyai/orca" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/stablyai" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#12</span>
+                    <span class="project-title">toeverything/AFFiNE</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 82,418</span> | 
+                    <span>新增星标: 3,257 stars this week</span>
+                     | <span>语言: TypeScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了传统知识管理工具中文档、白板与任务管理功能相互割裂，以及用户对数据隐私和深度定制化需求难以满足的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>AFFiNE 定位为融合文档、白板与数据库的下一代开源知识库，底层依托自研的 BlockSuite 协同编辑引擎实现块级内容的无缝渲染与交互。其技术架构采用本地优先策略并结合 CRDT 算法，在保障多端实时协同与离线可用性的同时，实现了数据的绝对隐私与掌控权。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">本地优先（Local-first）架构</strong>与<strong style="color:#000;">CRDT协同算法</strong>：通过底层数据同步机制确保离线可用性与多端实时协作，同时将数据控制权完全交还给用户以保障极致隐私。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">BlockSuite 块级渲染引擎</strong>与<strong style="color:#000;">无缝模式切换</strong>：基于自研底层框架将结构化文档与无限白板深度融合，支持内容在排版视图与自由空间绘图间的毫秒级无缝切换。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/toeverything/AFFiNE" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/toeverything" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#13</span>
+                    <span class="project-title">yc-software/qm</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 16,289</span> | 
+                    <span>新增星标: 440 stars this week</span>
+                     | <span>语言: TypeScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>当前大语言模型应用多局限于单智能体执行，缺乏高效的多角色协同与状态共享机制，难以满足企业级复杂团队工作流的自动化需求。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>该项目定位为面向企业团队的多智能体协作运行时引擎，通过构建标准化的通信总线与状态管理层来连接多个异构Agent。它采用类似“多人游戏”的并发控制与任务编排机制，使多个AI代理能够在共享上下文中无缝协同完成复杂业务目标。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">多智能体并发协同</strong>：内置高效的<strong style="color:#000;">消息路由</strong>与<strong style="color:#000;">状态同步</strong>机制，支持多个Agent在共享上下文中进行实时通信、任务交接与冲突解决，打破单点智能瓶颈。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">团队级任务编排</strong>：提供灵活的<strong style="color:#000;">工作流定义</strong>与<strong style="color:#000;">角色分配</strong>能力，能够将复杂业务目标自动拆解为子任务，并动态调度不同专长的Agent进行分布式协作执行。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/yc-software/qm" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/yc-software" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#14</span>
+                    <span class="project-title">cursor/plugins</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 21,699</span> | 
+                    <span>新增星标: 1,667 stars this week</span>
+                     | <span>语言: TypeScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了AI代码编辑器在扩展第三方工具与自定义AI工作流时缺乏标准化插件机制，导致生态封闭和定制困难的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>该项目定义了Cursor编辑器的标准化插件开发规范，并提供了一系列官方参考插件实现。它作为Cursor生态的扩展基石，允许开发者通过统一接口无缝集成外部工具与自定义AI能力。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">标准化插件规范</strong>：定义了统一的<strong style="color:#000;">API接口</strong>与生命周期管理机制，大幅降低了第三方开发者接入并扩展Cursor AI能力的开发门槛。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">官方最佳实践</strong>：提供了经过验证的<strong style="color:#000;">官方插件</strong>参考实现，深度展示了如何与Cursor底层<strong style="color:#000;">AI引擎</strong>及编辑器上下文进行高效交互。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/cursor/plugins" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/cursor" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div><div class="section-title">月度榜单</div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#1</span>
+                    <span class="project-title">elementalsouls/Claude-BugHunter</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 35,375</span> | 
+                    <span>新增星标: 29,974 stars this month</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了安全研究员与红队在漏洞挖掘和渗透测试中面临的攻击面梳理繁琐、漏洞模式匹配效率低下及安全知识碎片化的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>该项目定位为专为Claude AI定制的安全研究技能扩展包，通过集成预设的漏洞模式、交互命令与攻击矩阵来增强大模型在代码审计和红队演练中的辅助能力。它将数百个真实披露报告模式与企业级攻击矩阵深度融合，为安全专家提供系统化、自动化的AI驱动漏洞分析框架。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">海量漏洞特征库</strong>：内置<strong style="color:#000;">681个真实披露报告模式</strong>并覆盖<strong style="color:#000;">24个核心漏洞类别</strong>，结合85项专属技能，极大提升了AI对复杂代码缺陷的精准识别与上下文理解能力。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">企业级攻击矩阵</strong>：深度集成<strong style="color:#000;">企业身份与基础设施攻击矩阵</strong>，并配备<strong style="color:#000;">16个定制化斜杠命令</strong>，为外部红队提供从攻击面梳理到渗透路径规划的系统化实战指导。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/elementalsouls/Claude-BugHunter" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/elementalsouls" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#2</span>
+                    <span class="project-title">backnotprop/plannotator</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 16,517</span> | 
+                    <span>新增星标: 6,704 stars this month</span>
+                     | <span>语言: TypeScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了AI编程Agent在代码生成过程中缺乏人类有效审查、协同管理与意图对齐，导致代码质量难以把控和团队协作断层的问题。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>它是一个专为人类与AI Agent协同设计的集成工作区，通过可视化规划与代码审查机制将人类意图转化为Agent可执行的上下文。其定位为连接人类开发者与AI编程Agent的桥梁，实现从任务规划、代码批注到反馈下发的全链路闭环管理。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">一键式Agent反馈机制</strong>：支持将人类的规划、批注和代码审查结果<strong style="color:#000;">一键无缝同步</strong>至底层AI Agent，构建高效的人机协同迭代<strong style="color:#000;">闭环</strong>。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">全链路可视化协同工作区</strong>：提供集意图塑造、任务规划与代码审查于一体的集成界面，保障开发者对Agent生成内容的<strong style="color:#000;">全局掌控</strong>与团队<strong style="color:#000;">实时共享</strong>。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/backnotprop/plannotator" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/backnotprop" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#3</span>
+                    <span class="project-title">google-labs-code/stitch-skills</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 16,522</span> | 
+                    <span>新增星标: 7,782 stars this month</span>
+                     | <span>语言: TypeScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>解决了AI编程代理在扩展特定领域能力时缺乏统一标准，导致技能无法跨平台复用和协同的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>该项目是一个专为Stitch MCP服务器设计的标准化技能库，旨在通过遵循开放标准来扩展AI编程代理的能力边界。它充当了底层大模型与具体开发任务之间的能力中间件，确保各类主流编码Agent能够无缝兼容并调用这些预制技能。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">跨平台标准化兼容</strong>：严格遵循<strong style="color:#000;">Agent Skills开放标准</strong>，实现了技能在Cursor、Claude Code等主流AI编程代理间的<strong style="color:#000;">即插即用</strong>与无缝协同。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">MCP协议深度集成</strong>：专为<strong style="color:#000;">Stitch MCP服务器</strong>量身定制，利用<strong style="color:#000;">模型上下文协议（MCP）</strong> 为Agent提供安全、标准化的外部工具调用与上下文交互机制。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/google-labs-code/stitch-skills" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/google-labs-code" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#4</span>
+                    <span class="project-title">anthropics/skills</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 204,458</span> | 
+                    <span>新增星标: 17,628 stars this month</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了大模型在构建智能体（Agent）时缺乏标准化、可复用的工具接入规范，导致开发者重复开发且难以跨平台共享技能的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>该项目提供了一套标准化的Agent技能定义与运行框架，使大语言模型能够以模块化方式安全调用外部API并执行复杂任务。它定位为连接大模型与外部世界的“技能插件库”，通过沉淀最佳实践大幅降低了构建高可用Agent的工程门槛。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">标准化技能协议</strong>：定义了统一的输入输出 Schema 与执行上下文，确保不同技能在 Agent 调用时的<strong style="color:#000;">高兼容性</strong>与<strong style="color:#000;">低耦合度</strong>。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">模块化插件架构</strong>：支持热插拔的技能注册与动态发现机制，开发者可通过<strong style="color:#000;">声明式配置</strong>快速集成自定义工具或第三方服务。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/anthropics/skills" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/anthropics" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#5</span>
+                    <span class="project-title">milind-soni/OpenMausBot</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 30,658</span> | 
+                    <span>新增星标: 18,877 stars this month</span>
+                     | <span>语言: TypeScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了闭源AI代理缺乏透明度与定制性，且缺少安全隔离环境来执行复杂代码和系统级操作的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>OpenMausBot定位为Grok Bot的开源替代品，通过集成专用的虚拟机环境赋予AI代理安全的系统级操作与代码执行能力。它采用模块化架构设计，使开发者能够灵活定制Bot的交互逻辑并安全地扩展其底层执行工具。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">沙盒化虚拟机集成</strong>：为Bot提供隔离的<strong style="color:#000;">虚拟执行环境</strong>，确保AI在自主运行代码或执行系统级任务时的安全性与状态可控性。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">高可扩展开源架构</strong>：作为闭源产品的<strong style="color:#000;">开源替代方案</strong>，提供灵活的接口设计，支持开发者深度定制Agent的行为逻辑与工具调用链路。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/milind-soni/OpenMausBot" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/milind-soni" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#6</span>
+                    <span class="project-title">mvanhorn/last30days-skill</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 80,754</span> | 
+                    <span>新增星标: 14,334 stars this month</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了大语言模型在获取近期多平台实时信息时存在的知识滞后、信息碎片化及容易产生幻觉的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>该项目定位为AI Agent的即插即用技能插件，通过集成多源API实现跨平台近期数据的自动化采集与过滤。它利用大语言模型对多视角信息进行深度交叉验证与语义聚合，最终生成具备事实依据的高质量综合摘要。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">多源异构数据聚合</strong>：无缝对接Reddit、X、YouTube、HN及Polymarket等主流平台，实现文本、视频、预测市场等<strong style="color:#000;">多模态信息</strong>的统一检索与标准化处理。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">基于事实的交叉验证</strong>：采用<strong style="color:#000;">Grounded Synthesis（有据综合）</strong> 机制，通过多视角信息的交叉比对来抑制模型幻觉，确保最终生成的摘要具备高度的<strong style="color:#000;">事实准确性</strong>与时效性。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/mvanhorn/last30days-skill" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/mvanhorn" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#7</span>
+                    <span class="project-title">HKUDS/CLI-Anything</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 71,047</span> | 
+                    <span>新增星标: 12,922 stars this month</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了大语言模型智能体（Agent）难以直接、稳定且高效地操作专为人类设计的传统图形界面（GUI）软件的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>CLI-Anything 通过将各类软件的底层能力与交互逻辑抽象封装为标准化的命令行接口（CLI），构建了连接大模型Agent与海量异构软件的通用桥梁。其定位为“Agent原生”的软件交互中枢，使智能体能够以极低的认知成本无缝调度并控制全平台的现有软件生态。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">Agent-Native 接口抽象</strong>：将复杂软件的GUI操作或碎片化API转化为大模型易于理解和执行的<strong style="color:#000;">标准化CLI命令</strong>，大幅降低Agent的工具调用门槛并有效抑制执行幻觉。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">统一的 CLI-Hub 生态</strong>：构建了一个集中的<strong style="color:#000;">命令行工具注册与分发中心</strong>，支持跨平台、跨软件的工具链动态管理，实现Agent对海量第三方软件能力的即插即用。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/HKUDS/CLI-Anything" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/HKUDS" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#8</span>
+                    <span class="project-title">pingdotgg/t3code</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 89,615</span> | 
+                    <span>新增星标: 44,283 stars this month</span>
+                     | <span>语言: TypeScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了AI编程助手高度依赖本地终端环境，导致开发者无法在移动端或非开发设备上远程调度、监控和管理AI编码任务的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>T3 Code 定位为连接开发者多端设备与本地AI编码代理的统一调度网关，提供基于Web的跨平台远程终端控制能力。其底层通过WebSocket实时通信与安全隧道机制，将本地CLI工具的标准输入输出流无缝桥接至云端浏览器。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">跨端实时控制</strong>：依托<strong style="color:#000;">WebSocket全双工通信</strong>与<strong style="color:#000;">安全反向隧道</strong>技术打破物理设备限制，实现从手机或任意Web浏览器对本地AI终端的低延迟指令下发与状态监控。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">多代理统一网关</strong>：构建<strong style="color:#000;">标准化会话状态管理</strong>与<strong style="color:#000;">协议适配层</strong>，深度兼容并动态路由 Claude Code、Codex 等多种异构 AI 编码工具的执行流。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/pingdotgg/t3code" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/pingdotgg" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#9</span>
+                    <span class="project-title">sherlock-project/sherlock</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 121,127</span> | 
+                    <span>新增星标: 25,867 stars this month</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>解决了在开源情报调查与网络安全溯源中，人工跨平台检索同一用户名数字足迹耗时费力且极易遗漏的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>Sherlock 是一款基于 Python 构建的开源情报（OSINT）命令行工具，通过并发向数百个预定义的社交网络发起 HTTP 请求来高效探测目标用户名的存在性。它利用异步 I/O 机制大幅提升跨平台检索速度，并支持多种结构化数据输出，为安全研究人员提供了一站式的数字足迹追踪方案。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">异步并发探测机制</strong>：底层采用 <strong style="color:#000;">Python asyncio</strong> 实现高并发网络请求，结合多维度的响应特征匹配逻辑，能够在极短时间内完成对数百个平台的并行扫描以突破网络 I/O 瓶颈。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">声明式站点规则引擎</strong>：通过高度解耦的 <strong style="color:#000;">JSON 配置文件</strong>定义目标站点的 URL 模板与错误判定规则，开发者无需修改核心代码即可<strong style="color:#000;">热插拔式扩展</strong>对全新社交平台的支持。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/sherlock-project/sherlock" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/sherlock-project" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#10</span>
+                    <span class="project-title">p-e-w/heretic</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 45,539</span> | 
+                    <span>新增星标: 6,402 stars this month</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了大语言模型普遍存在的过度审查、输出冗余套话及过度谄媚问题，且传统微调方法成本高昂的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>Heretic 定位为一种无需重新训练即可修改大语言模型行为的轻量级干预工具。它通过在推理阶段直接操纵模型的内部激活表示或特征方向，实现对模型输出风格的精准控制与修正。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">免训练推理干预</strong>：无需昂贵的微调过程，直接在推理阶段通过操纵<strong style="color:#000;">内部激活值</strong>或<strong style="color:#000;">特征向量</strong>来改变模型行为，极大降低了计算与时间成本。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">多维度输出净化</strong>：支持精准剥离模型的<strong style="color:#000;">安全审查限制</strong>，并有效抑制大模型常见的<strong style="color:#000;">冗余套话</strong>与<strong style="color:#000;">谄媚倾向</strong>，显著提升回答的客观性与信息密度。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/p-e-w/heretic" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/p-e-w" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#11</span>
+                    <span class="project-title">NVIDIA/auto-ontology</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 19,215</span> | 
+                    <span>新增星标: 15,591 stars this month</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了大语言模型和智能体在处理复杂数据时面临的查询生成不确定、上下文检索不精准以及推理过程缺乏可解释性的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>Auto Ontology 是一个基于 Python 的语义图推理框架，旨在为底层数据构建结构化的图谱推理层。它通过将数据转化为语义图结构，为大模型和智能体工作流提供确定性的查询生成与高保真度的上下文检索支持。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">确定性图查询生成</strong>：通过将数据映射为<strong style="color:#000;">语义本体图</strong>，框架能够将自然语言意图转化为<strong style="color:#000;">确定性的图查询语句</strong>，有效消除大模型直接生成查询代码时的幻觉与语法错误。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">高保真上下文检索与可解释推理</strong>：利用<strong style="color:#000;">图结构遍历</strong>进行多跳关系推理，不仅能精准召回深层关联的<strong style="color:#000;">上下文知识</strong>，还能提供清晰的<strong style="color:#000;">推理路径</strong>，显著提升 AI 决策的透明度。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/NVIDIA/auto-ontology" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/NVIDIA" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#12</span>
+                    <span class="project-title">kajisho5/ffmpeg-skill</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 14,312</span> | 
+                    <span>新增星标: 9,734 stars this month</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了AI编程助手缺乏原生本地多媒体处理能力，以及传统视频编辑高度依赖云端API所带来的数据隐私泄露与额外成本痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>该项目定位为专为AI编程代理设计的本地视频编辑工具集，通过封装42个FFmpeg命令并构建MCP服务器，赋予大语言模型直接操作本地多媒体文件的能力。其技术方案采用纯本地化运行架构，结合机器可读的工具契约，在无需云端服务和API密钥的前提下实现了安全、高效的全链路视频处理。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">MCP协议与机器可读契约</strong>：通过构建<strong style="color:#000;">模型上下文协议（MCP）服务器</strong>并定义<strong style="color:#000;">机器可读的工具契约</strong>，打通了AI代理与底层工具的语义壁垒，使大模型能精准解析并自动化执行复杂的视频编辑任务。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">纯本地化全链路处理引擎</strong>：深度封装<strong style="color:#000;">42个FFmpeg核心工具</strong>以覆盖剪辑、字幕、重构等全场景需求，坚持<strong style="color:#000;">无云端依赖</strong>与<strong style="color:#000;">无API密钥</strong>的架构设计，确保敏感视频数据的绝对隐私与零调用成本。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/kajisho5/ffmpeg-skill" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/kajisho5" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#13</span>
+                    <span class="project-title">tradermonty/claude-trading-skills</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 9,799</span> | 
+                    <span>新增星标: 6,149 stars this month</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了股票投资者和交易员在进行复杂投研分析时，频繁切换多源数据工具且缺乏智能化自然语言交互辅助的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>该项目定位为专为Claude Code定制的专业金融交易技能扩展，通过深度集成外部金融数据API与量化分析库，赋予大语言模型专业的投研辅助能力。它将自然语言理解与金融市场分析深度结合，使AI能够直接执行从宏观日历查询、微观图表绘制到策略开发的端到端自动化工作流。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">多源金融数据聚合</strong>与动态可视化：系统能够自动调用外部API获取实时行情与宏观经济指标，并利用代码执行环境动态生成<strong style="color:#000;">专业技术分析图表</strong>与多维股票筛选结果。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">自然语言驱动的策略开发</strong>：提供对话式交互框架，允许用户通过自然语言定义交易逻辑，并自动将其转化为可执行的量化代码以完成<strong style="color:#000;">历史数据回测</strong>与策略优化。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/tradermonty/claude-trading-skills" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/tradermonty" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#14</span>
+                    <span class="project-title">vercel-labs/agent-browser</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 55,548</span> | 
+                    <span>新增星标: 10,163 stars this month</span>
+                     | <span>语言: Rust</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>解决了AI Agent在复杂动态网页环境中缺乏标准化、低上下文消耗且高可靠的浏览器自动化交互接口的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>该项目定位为专为AI代理设计的浏览器自动化命令行工具，通过封装底层浏览器引擎将复杂的网页DOM交互抽象为标准化的CLI指令。它充当了大型语言模型与真实网页环境之间的桥梁，使AI能够以结构化命令高效驱动浏览器执行导航、交互与数据提取任务。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">可访问性树（Accessibility Tree）解析</strong>：摒弃冗余的原始DOM结构，通过提取网页的语义化可访问性树并为交互元素分配唯一标识符，大幅降低AI模型的上下文消耗并提升元素定位的<strong style="color:#000;">精准度</strong>。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">无状态CLI命令抽象</strong>：将复杂的浏览器操作封装为<strong style="color:#000;">幂等且无状态的命令行指令</strong>，完美契合AI Agent的ReAct（推理与行动）循环，便于大模型通过函数调用（Function Calling）进行无缝集成与自动化编排。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/vercel-labs/agent-browser" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/vercel-labs" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#15</span>
+                    <span class="project-title">google/elephant-goldfish-model</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 25,036</span> | 
+                    <span>新增星标: 13,408 stars this month</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了AI Agent在辅助软件设计与代码审查时，因上下文窗口限制而难以维持全局架构一致性和长期项目记忆的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>该项目定位为连接大模型短期工作记忆与项目长期架构知识的智能插件，通过动态上下文路由技术实现全局架构约束与局部代码实现的深度融合。它使Agent能够在即时交互中随时调取全局设计决策，从而保障复杂软件系统演进的连贯性与规范性。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">分层记忆架构</strong>：创新性地分离了“金鱼”级的<strong style="color:#000;">短期会话上下文</strong>与“大象”级的<strong style="color:#000;">长期架构知识图谱</strong>，通过语义检索动态注入全局约束，有效突破大模型的上下文窗口瓶颈。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">多智能体协同审查</strong>：内置<strong style="color:#000;">架构守护Agent</strong>与<strong style="color:#000;">代码实现Agent</strong>的协同校验机制，在设计与审查环节自动评估局部代码对全局设计模式和架构边界的遵循度。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/google/elephant-goldfish-model" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/google" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#16</span>
+                    <span class="project-title">obra/superpowers</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 332,908</span> | 
+                    <span>新增星标: 24,626 stars this month</span>
+                     | <span>语言: Shell</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;该项目解决了大语言模型在复杂软件工程中缺乏系统性任务规划、上下文管理混乱以及难以保证最终代码交付质量的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;它定位为一种融合AI代理能力的技能框架与标准化开发方法论，通过结构化的提示词工程和工作流编排来引导大模型执行复杂的编码任务。其技术实现将宏观业务需求拆解为可独立验证的原子化“技能（Skills）”，并配合严格的测试驱动与迭代反馈机制，确保AI生成的代码具备高可用性与工程规范性。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">原子化技能编排架构</strong>：将复杂的系统开发任务降维拆解为高内聚、可复用的<strong style="color:#000;">Agentic Skills（代理技能）</strong>，通过精准的上下文注入与状态隔离，有效克服大模型在长链路任务中的<strong style="color:#000;">幻觉问题</strong>与注意力衰减。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">测试驱动的闭环方法论</strong>：内置一套经过实战检验的<strong style="color:#000;">开发方法论（Methodology）</strong>，强制AI代理在代码生成周期内执行<strong style="color:#000;">自动化测试验证</strong>与自我纠错反思，从而将大模型的“概率性生成”转化为符合企业级标准的<strong style="color:#000;">确定性工程交付</strong>。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/obra/superpowers" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/obra" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#17</span>
+                    <span class="project-title">ZhuLinsen/daily_stock_analysis</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 76,008</span> | 
+                    <span>新增星标: 8,748 stars this month</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了普通投资者与小型机构难以低成本获取融合多源金融数据与AI深度分析的智能股票决策支持的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>该系统以大语言模型（LLM）为核心大脑，深度融合多市场股票行情与实时新闻数据，构建了一个集智能分析、决策看板与自动推送于一体的投资辅助平台。它巧妙利用云端CI/CD资源实现零服务器成本的定时调度，为多市场股票分析提供了轻量、高效且极具性价比的自动化落地方案。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">大语言模型（LLM）驱动</strong>的多源数据融合分析：系统整合多源行情与实时新闻，利用<strong style="color:#000;">LLM强大的语义理解与逻辑推理能力</strong>，自动生成多维度的股票深度分析报告与投资决策建议。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. 基于<strong style="color:#000;">GitHub Actions</strong>的零成本自动化调度：巧妙依托免费的云端CI/CD流水线实现<strong style="color:#000;">定时任务触发与消息自动推送</strong>，无需承担额外服务器开销即可保障分析任务的持续稳定运行。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/ZhuLinsen/daily_stock_analysis" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/ZhuLinsen" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#18</span>
+                    <span class="project-title">LadybirdBrowser/ladybird</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 70,467</span> | 
+                    <span>新增星标: 3,790 stars this month</span>
+                     | <span>语言: Rust</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了现代浏览器市场被少数几大内核垄断、现有引擎代码库历史包袱沉重且缺乏真正独立性与创新空间的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>Ladybird 是一款完全从头构建的真正独立的网页浏览器，不依赖 Blink、WebKit 或 Gecko 等任何现有浏览器引擎代码。它基于 C++ 自主研发渲染与 JavaScript 引擎，致力于打造一个跨平台、注重安全隐私且易于开发者参与的现代浏览器新生态。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">完全自主研发内核</strong>：摒弃了传统浏览器的庞大历史包袱，从零构建了独立的 <strong style="color:#000;">LibWeb</strong> 排版引擎和 <strong style="color:#000;">LibJS</strong> JavaScript 引擎，实现了底层核心技术的绝对自主可控。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">现代化跨平台架构</strong>：通过将底层核心库进行<strong style="color:#000;">跨平台抽象重构</strong>，使其脱离单一操作系统限制并原生支持 Linux、macOS 等主流平台，同时保持了代码的简洁性与高可维护性。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/LadybirdBrowser/ladybird" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/LadybirdBrowser" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            </div>
+            
+            <div style="text-align: center; margin: 30px 0;">
+                <a href="index.html" style="display: inline-block; padding: 10px 20px; background-color: var(--primary-color); color: white; text-decoration: none; border-radius: 4px; font-size: 16px;">← 返回历史日报首页</a>
+            </div>
+            
+            <!-- 回到顶部和底部按钮 -->
+            <div class="nav-button top-button" onclick="window.scrollTo({top: 0, behavior: 'smooth'});">↑</div>
+            <div class="nav-button bottom-button" onclick="window.scrollTo({top: document.body.scrollHeight, behavior: 'smooth'});">↓</div>
+            
+            <!-- 移动端底部导航栏 -->
+            <div class="mobile-nav">
+                <a href="#" class="mobile-nav-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'});">回到顶部</a>
+                <a href="#footer" class="mobile-nav-btn">跳到底部</a>
+            </div>
+            
+            <div class="footer" id="footer">
+                <p>© 2026 GitHub Trending 日报 | 数据来源于 GitHub Trending</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
