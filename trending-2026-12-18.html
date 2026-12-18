@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Trending - 2026 / 12 / 18</title>
+    <style>
+        :root {
+            --primary-color: #0366d6;
+            --background-color: #f6f8fa;
+            --card-background: #ffffff;
+            --text-color: #333333;
+            --border-color: #e1e4e8;
+        }
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        html, body {
+            overflow-x: hidden; /* 防止横向滚动 */
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--background-color);
+        }
+        
+        /* 内容区域 */
+        .content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .mobile-nav {
+            display: none;
+        }
+        
+        /* 移动端优化 */
+        @media screen and (max-width: 768px) {
+            .content {
+                padding: 10px;
+                width: 100%;
+            }
+            
+            .project {
+                padding: 15px;
+            }
+            
+            .project-title {
+                font-size: 20px;
+            }
+            
+            /* 在移动端隐藏圆形导航按钮 */
+            .nav-button {
+                display: none;
+            }
+        }
+        
+        /* 移动端底部导航栏 */
+        @media screen and (max-width: 768px) {
+            body {
+                padding-bottom: 70px;
+            }
+
+            .mobile-nav {
+                position: fixed;
+                bottom: 0;
+                left: 0;
+                width: 100%;
+                background-color: var(--card-background);
+                display: flex;
+                justify-content: space-around;
+                padding: 10px 0;
+                box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+                z-index: 1000;
+            }
+            
+            .mobile-nav-btn {
+                flex: 1;
+                text-align: center;
+                padding: 10px;
+                color: var(--primary-color);
+                text-decoration: none;
+                font-size: 14px;
+                border-radius: 4px;
+            }
+            
+            .mobile-nav-btn:hover {
+                background-color: #f0f0f0;
+            }
+        }
+        
+        .project {
+            background: var(--card-background);
+            margin-bottom: 20px;
+            padding: 20px;
+            border-radius: 6px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        
+        .project-title {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #24292e;
+        }
+        
+        .project-stats {
+            font-size: 14px;
+            color: #586069;
+            margin-bottom: 15px;
+        }
+        
+        .project-content {
+            margin-bottom: 15px;
+        }
+        
+        .project-link {
+            display: inline-block;
+            color: var(--primary-color);
+            text-decoration: none;
+            font-size: 14px;
+        }
+        
+        .project-link:hover {
+            text-decoration: underline;
+        }
+        
+        .section-title {
+            font-size: 28px;
+            font-weight: 600;
+            margin: 30px 0 20px 0;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--border-color);
+            color: #24292e;
+        }
+        
+        .rank-number {
+            font-size: 20px;
+            font-weight: bold;
+            color: #666;
+            margin-right: 10px;
+        }
+        
+        /* 回到顶部和底部按钮 */
+        .nav-button {
+            position: fixed;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            line-height: 50px;
+            font-size: 24px;
+            cursor: pointer;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+            z-index: 1000;
+            right: 20px;
+            /* 确保按钮不会超出视口导致滚动 */
+            max-width: calc(100vw - 20px);
+        }
+        
+        .top-button {
+            top: 50%;
+            transform: translateY(-100%);
+        }
+        
+        .bottom-button {
+            top: 58%;
+            transform: translateY(-100%);
+        }
+        
+        .nav-button:hover {
+            background-color: #0251a0;
+        }
+        
+        /* 页脚 */
+        .footer {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+            font-size: 14px;
+            border-top: 1px solid var(--border-color);
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div class="content">
+        <div style="text-align: center; margin-bottom: 20px; color: #666;">
+            <p>2026 / 12 / 18</p>
+        </div><div class="section-title">今日趋势</div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#1</span>
+                    <span class="project-title">openai/plugins</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 11,329</span> | 
+                    <span>新增星标: 1,248 stars today</span>
+                     | <span>语言: JavaScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>OpenAI Plugins</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/openai/plugins" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/openai" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#2</span>
+                    <span class="project-title">mattpocock/skills</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 350,950</span> | 
+                    <span>新增星标: 1,347 stars today</span>
+                     | <span>语言: Shell</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>Skills for Real Engineers. Straight from my .agents directory.</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/mattpocock/skills" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/mattpocock" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#3</span>
+                    <span class="project-title">shanraisshan/claude-code-best-practice</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 72,607</span> | 
+                    <span>新增星标: 1,265 stars today</span>
+                     | <span>语言: HTML</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>from vibe coding to agentic engineering - practice makes claude perfect</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/shanraisshan/claude-code-best-practice" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/shanraisshan" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#4</span>
+                    <span class="project-title">google-gemini/gemini-skills</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 6,027</span> | 
+                    <span>新增星标: 265 stars today</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>Skills for the Gemini API, SDK and model/agent interactions</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/google-gemini/gemini-skills" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/google-gemini" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#5</span>
+                    <span class="project-title">danieldaeschle/rusty-teams</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 3,083</span> | 
+                    <span>新增星标: 670 stars today</span>
+                     | <span>语言: Rust</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>A fast, native Microsoft Teams chat client.</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/danieldaeschle/rusty-teams" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/danieldaeschle" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#6</span>
+                    <span class="project-title">gofiber/fiber</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 40,991</span> | 
+                    <span>新增星标: 385 stars today</span>
+                     | <span>语言: Go</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>⚡️ Express inspired web framework written in Go</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/gofiber/fiber" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/gofiber" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#7</span>
+                    <span class="project-title">commaai/openpilot</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 65,377</span> | 
+                    <span>新增星标: 218 stars today</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/commaai/openpilot" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/commaai" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#8</span>
+                    <span class="project-title">aquasecurity/trivy</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 40,834</span> | 
+                    <span>新增星标: 369 stars today</span>
+                     | <span>语言: Go</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/aquasecurity/trivy" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/aquasecurity" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#9</span>
+                    <span class="project-title">Zaneris/passenger</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 2,174</span> | 
+                    <span>新增星标: 386 stars today</span>
+                     | <span>语言: C#</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/Zaneris/passenger" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/Zaneris" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#10</span>
+                    <span class="project-title">BitterSecurity/Decepticon</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 19,254</span> | 
+                    <span>新增星标: 1,419 stars today</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了传统红队演练和渗透测试高度依赖人工经验、执行成本高且难以实现规模化与持续性攻击面验证的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>该项目定位为面向红队的AI驱动自主渗透测试平台，通过集成大语言模型的逻辑推理能力与自动化安全工具链来实现攻击流程的闭环。它采用智能代理架构，使系统能够自主进行目标侦察、漏洞利用规划及后渗透操作，从而大幅降低人工干预。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">自主攻击路径规划</strong>：基于<strong style="color:#000;">大语言模型</strong>的推理与反思机制，代理能够动态分析环境反馈并<strong style="color:#000;">自主决策</strong>下一步攻击动作，实现复杂攻击链的自动化构建。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">动态工具链编排</strong>：内置<strong style="color:#000;">模块化武器库</strong>，支持根据当前攻击上下文<strong style="color:#000;">动态调用</strong>各类渗透测试工具，实现从侦察到权限提升的无缝衔接。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/BitterSecurity/Decepticon" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/BitterSecurity" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#11</span>
+                    <span class="project-title">obra/superpowers</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 339,841</span> | 
+                    <span>新增星标: 571 stars today</span>
+                     | <span>语言: Shell</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>An agentic skills framework & software development methodology that works.</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/obra/superpowers" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/obra" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div><div class="section-title">本周热门</div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#1</span>
+                    <span class="project-title">BitterSecurity/Decepticon</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 19,254</span> | 
+                    <span>新增星标: 8,324 stars this week</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了传统红队演练和渗透测试高度依赖人工经验、执行成本高且难以实现规模化与持续性攻击面验证的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>该项目定位为面向红队的AI驱动自主渗透测试平台，通过集成大语言模型的逻辑推理能力与自动化安全工具链来实现攻击流程的闭环。它采用智能代理架构，使系统能够自主进行目标侦察、漏洞利用规划及后渗透操作，从而大幅降低人工干预。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">自主攻击路径规划</strong>：基于<strong style="color:#000;">大语言模型</strong>的推理与反思机制，代理能够动态分析环境反馈并<strong style="color:#000;">自主决策</strong>下一步攻击动作，实现复杂攻击链的自动化构建。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">动态工具链编排</strong>：内置<strong style="color:#000;">模块化武器库</strong>，支持根据当前攻击上下文<strong style="color:#000;">动态调用</strong>各类渗透测试工具，实现从侦察到权限提升的无缝衔接。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/BitterSecurity/Decepticon" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/BitterSecurity" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#2</span>
+                    <span class="project-title">twobirdsfly/Hentai-Park</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 19,333</span> | 
+                    <span>新增星标: 13,305 stars this week</span>
+                     | <span>语言: TypeScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了成人内容分散于多个独立平台导致用户频繁切换应用、缺乏统一内容管理及隐私保护薄弱的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>该项目定位为一款全媒介类型的跨平台内容聚合客户端，通过构建统一的数据适配层来整合图集、视频、音声等异构资源。其基于跨平台框架开发，结合本地加密存储与多媒体渲染引擎，为用户提供无缝的检索、消费与订阅体验。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">跨平台异构数据聚合</strong>：通过构建标准化的数据适配层与<strong style="color:#000;">聚合搜索引擎</strong>，无缝整合多源多格式媒体资源，实现统一的内容检索与多媒体渲染。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">端到端隐私保护与离线管理</strong>：采用<strong style="color:#000;">本地加密存储</strong>机制保障用户浏览与订阅数据的绝对隐私，并结合多线程分片技术实现高效的<strong style="color:#000;">离线下载</strong>与断点续传。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/twobirdsfly/Hentai-Park" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/twobirdsfly" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#3</span>
+                    <span class="project-title">mksglu/context-mode</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 42,161</span> | 
+                    <span>新增星标: 6,461 stars this week</span>
+                     | <span>语言: JavaScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/mksglu/context-mode" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/mksglu" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#4</span>
+                    <span class="project-title">langbot-app/LangBot</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 25,612</span> | 
+                    <span>新增星标: 4,378 stars this week</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/langbot-app/LangBot" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/langbot-app" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#5</span>
+                    <span class="project-title">magnitudedev/magnitude</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 21,808</span> | 
+                    <span>新增星标: 5,835 stars this week</span>
+                     | <span>语言: Rust</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/magnitudedev/magnitude" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/magnitudedev" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#6</span>
+                    <span class="project-title">koala73/worldmonitor</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 95,435</span> | 
+                    <span>新增星标: 3,418 stars this week</span>
+                     | <span>语言: TypeScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/koala73/worldmonitor" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/koala73" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#7</span>
+                    <span class="project-title">openai/plugins</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 11,329</span> | 
+                    <span>新增星标: 2,209 stars this week</span>
+                     | <span>语言: JavaScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>OpenAI Plugins</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/openai/plugins" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/openai" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#8</span>
+                    <span class="project-title">MiniMax-AI/minimax-code</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 3,769</span> | 
+                    <span>新增星标: 940 stars this week</span>
+                     | <span>语言: TypeScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/MiniMax-AI/minimax-code" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/MiniMax-AI" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#9</span>
+                    <span class="project-title">KKKKhazix/khazix-skills</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 24,127</span> | 
+                    <span>新增星标: 952 stars this week</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了当前AI Agent开发中单一模型能力受限、多智能体协作缺乏标准化技能库以及复杂工程任务执行效率低下的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>该项目是一个开源的模块化AI技能插件库，通过将复杂任务拆解为多个专业Agent并兼容Claude Code等主流工具，构建了多智能体协作的标准化执行框架。它定位为数字生命与AI Agent的能力扩展中枢，旨在通过丰富的垂直场景技能矩阵大幅提升AI解决复杂工程问题的综合能力。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">多智能体协作架构</strong>：依托agent-cast与leader机制实现<strong style="color:#000;">多模型协同</strong>与任务动态编排，有效突破单一模型在复杂推理中的能力瓶颈。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">专业化技能矩阵</strong>：内置40+ agents及storage-analyzer等<strong style="color:#000;">垂直场景技能</strong>，无缝集成主流代码大模型工具，实现开箱即用的工程化赋能。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/KKKKhazix/khazix-skills" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/KKKKhazix" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#10</span>
+                    <span class="project-title">shanraisshan/claude-code-best-practice</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 72,608</span> | 
+                    <span>新增星标: 2,256 stars this week</span>
+                     | <span>语言: HTML</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>from vibe coding to agentic engineering - practice makes claude perfect</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/shanraisshan/claude-code-best-practice" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/shanraisshan" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#11</span>
+                    <span class="project-title">NousResearch/hermes-agent</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 273,959</span> | 
+                    <span>新增星标: 4,257 stars this week</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>The agent that grows with you</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/NousResearch/hermes-agent" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/NousResearch" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#12</span>
+                    <span class="project-title">jesdga95/basalt</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 8,055</span> | 
+                    <span>新增星标: 2,461 stars this week</span>
+                     | <span>语言: C++</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;解决了大语言模型在本地私有化部署时，因未能充分榨干新一代GPU底层硬件特性而导致的推理延迟高与算力浪费的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;该项目定位为专为NVIDIA Blackwell架构深度定制的本地大模型推理引擎，通过底层算子重写与显存管理重构来释放极致性能。其技术方案深度融合了Blackwell的第二代Transformer引擎与低精度计算特性，实现了从模型量化到张量并行的全链路硬件级加速。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">第二代Transformer引擎深度适配</strong>：原生支持Blackwell架构的<strong style="color:#000;">FP4/FP8微缩精度</strong>计算，结合硬件级<strong style="color:#000;">张量核心（Tensor Cores）</strong> 指令集优化，在保持模型精度的同时实现推理吞吐量指数级跃升。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">极速显存与通信调度优化</strong>：针对Blackwell的<strong style="color:#000;">HBM3e高带宽显存</strong>重构了<strong style="color:#000;">PagedAttention与KV Cache</strong>管理机制，并利用底层<strong style="color:#000;">NVLink</strong>互联特性优化多卡本地推理时的通信开销，大幅降低首字响应延迟（TTFT）。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/jesdga95/basalt" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/jesdga95" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#13</span>
+                    <span class="project-title">hindsightai/hindsight</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 74,562</span> | 
+                    <span>新增星标: 6,103 stars this week</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>Hindsight: Agent Memory That Learns</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/hindsightai/hindsight" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/hindsightai" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#14</span>
+                    <span class="project-title">forcedotcom/sf-skills</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 1,759</span> | 
+                    <span>新增星标: 506 stars this week</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/forcedotcom/sf-skills" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/forcedotcom" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#15</span>
+                    <span class="project-title">DietrichGebert/ponytail</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 215,475</span> | 
+                    <span>新增星标: 7,133 stars this week</span>
+                     | <span>语言: JavaScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了当前AI编程助手普遍倾向于生成冗长、过度设计的代码，从而导致项目代码库膨胀与维护成本剧增的“过度工程”痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>该项目通过注入定制化的系统提示词与行为约束，将AI代理的思维模式重塑为追求极简、善于复用且拒绝冗余的资深开发者。其定位为一个优化AI代码生成质量的指令框架，深度践行“最好的代码是从未写过的代码”这一极简架构哲学。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">极简主义约束</strong>：通过严格的提示词工程限制AI的过度发散，强制其在生成代码前评估必要性，优先选择<strong style="color:#000;">不写代码</strong>或<strong style="color:#000;">删减冗余</strong>来解决业务问题。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">资深思维模拟</strong>：内置<strong style="color:#000;">高级架构决策</strong>逻辑，引导AI优先复用现有生态、简化抽象层并避免重复造轮子，确保输出代码具备极高的<strong style="color:#000;">可维护性</strong>与<strong style="color:#000;">信噪比</strong>。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/DietrichGebert/ponytail" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/DietrichGebert" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div><div class="section-title">月度榜单</div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#1</span>
+                    <span class="project-title">BaaRai/ARTEX</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 45,195</span> | 
+                    <span>新增星标: 39,703 stars this month</span>
+                     | <span>语言: Go</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/BaaRai/ARTEX" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/BaaRai" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#2</span>
+                    <span class="project-title">elementalsouls/Claude-BugHunter</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 39,241</span> | 
+                    <span>新增星标: 31,430 stars this month</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>解决了安全研究员与红队在漏洞挖掘和渗透测试中，缺乏系统化且智能化的AI辅助工具来高效梳理攻击面与匹配历史漏洞模式的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>该项目定位为基于Claude Code的增强型安全技能包，通过集成丰富的预设命令和专家级技能，将大语言模型转化为专业的自动化红队助手。它利用内置的海量已披露漏洞模式和企业级攻击矩阵，赋能安全人员快速构建针对复杂网络环境的标准化攻击与测试链路。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">海量漏洞模式库</strong>：内置<strong style="color:#000;">681个已披露报告模式</strong>并覆盖<strong style="color:#000;">24个核心漏洞类别</strong>，结合85项专业技能，实现从漏洞发现到利用的<strong style="color:#000;">智能化知识检索</strong>与上下文增强。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">企业级攻击矩阵</strong>：深度集成<strong style="color:#000;">企业身份</strong>与<strong style="color:#000;">基础设施攻击矩阵</strong>，配合16个快捷斜杠命令，支持红队快速编排针对复杂企业架构的<strong style="color:#000;">自动化渗透测试工作流</strong>。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/elementalsouls/Claude-BugHunter" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/elementalsouls" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#3</span>
+                    <span class="project-title">mvanhorn/last30days-skill</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 85,400</span> | 
+                    <span>新增星标: 17,109 stars this month</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/mvanhorn/last30days-skill" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/mvanhorn" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#4</span>
+                    <span class="project-title">HKUDS/CLI-Anything</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 74,431</span> | 
+                    <span>新增星标: 15,649 stars this month</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了AI Agent在自动化操控海量传统软件时，因缺乏稳定、标准化的底层交互接口而导致的操作门槛高与泛化能力差的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>其定位为连接传统软件与大模型Agent的通用中间件，通过自动化提取和封装软件功能，将复杂的GUI或私有API转化为标准化的命令行接口（CLI）。在技术实现上，它构建了统一的CLI-Hub生态，使大语言模型能够以语义化、低认知负载的终端命令直接驱动任意软件，从而实现真正的“Agent-Native”交互。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">自动化CLI生成与封装</strong>：能够自动解析传统软件的GUI元素或底层逻辑，并将其无缝转化为<strong style="color:#000;">语义化</strong>且<strong style="color:#000;">结构化</strong>的命令行接口，大幅降低大模型的理解与调用成本。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">统一的Agent-Native交互协议</strong>：依托<strong style="color:#000;">CLI-Hub</strong>构建标准化的命令路由与执行引擎，为各类软件提供<strong style="color:#000;">跨平台</strong>、<strong style="color:#000;">高鲁棒性</strong>的终端操作环境，确保Agent指令的精准执行与状态反馈。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/HKUDS/CLI-Anything" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/HKUDS" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#5</span>
+                    <span class="project-title">google-labs-code/stitch-skills</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 18,350</span> | 
+                    <span>新增星标: 8,556 stars this month</span>
+                     | <span>语言: TypeScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>解决了各类AI编程助手之间能力扩展不互通、缺乏标准化技能复用机制从而导致重复开发的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>该项目定位为基于Stitch MCP服务器的标准化Agent技能库，通过遵循Agent Skills开放标准来实现跨平台的技能定义与上下文交互。它使得开发者只需编写一次技能逻辑，即可无缝集成到Antigravity、Gemini CLI、Claude Code及Cursor等多种主流AI编程Agent中。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">开放标准兼容</strong>：严格遵循<strong style="color:#000;">Agent Skills开放标准</strong>与<strong style="color:#000;">MCP协议</strong>，确保技能定义的规范化与模型上下文交互的标准化。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">跨生态无缝集成</strong>：具备卓越的<strong style="color:#000;">跨Agent兼容性</strong>，支持将同一套技能库直接赋能于<strong style="color:#000;">Cursor</strong>、<strong style="color:#000;">Claude Code</strong>等主流AI编程助手，彻底打破工具链壁垒。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/google-labs-code/stitch-skills" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/google-labs-code" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#6</span>
+                    <span class="project-title">pingdotgg/t3code</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 104,060</span> | 
+                    <span>新增星标: 40,810 stars this month</span>
+                     | <span>语言: TypeScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了开发者在使用命令行形态的AI编程助手时受限于本地物理设备，无法通过手机等远程终端随时随地进行代码控制与交互的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>它定位为AI编程助手的跨设备远程控制中枢，通过构建安全的网络代理层将本地CLI环境映射至Web或移动端界面。其技术方案利用实时双向通信协议，实现了终端输入输出流在任意设备间的低延迟同步与会话状态管理。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">跨端实时流式渲染</strong>：支持将AI生成的代码流和终端输出无缝适配到不同尺寸的屏幕，提供低延迟的<strong style="color:#000;">交互式终端体验</strong>。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">多模型统一代理网关</strong>：内置对多种AI编程引擎的<strong style="color:#000;">协议适配与路由分发</strong>，实现单一控制面板对底层多个AI Agent的集中调度。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/pingdotgg/t3code" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/pingdotgg" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#7</span>
+                    <span class="project-title">cursor/plugins</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 25,985</span> | 
+                    <span>新增星标: 9,261 stars this month</span>
+                     | <span>语言: TypeScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>Cursor plugin specification and official plugins</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/cursor/plugins" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/cursor" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#8</span>
+                    <span class="project-title">p-e-w/heretic</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 47,590</span> | 
+                    <span>新增星标: 6,440 stars this month</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;该项目解决了当前大语言模型普遍存在的过度审查、生成冗余废话及过度迎合用户，且传统微调成本高昂的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;该项目定位为一种轻量级的语言模型推理期干预工具，通过在推理阶段直接操纵模型的内部激活值来改变模型行为，完全无需重新训练。其技术方案基于表示工程理念，通过识别并抑制与审查、废话和谄媚相关的特定神经元激活模式，从而实现对模型输出风格的精准控制。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">免训练激活干预</strong>：通过在推理阶段动态修改大模型的<strong style="color:#000;">隐藏层激活值</strong>，无需昂贵的微调或强化学习即可实时、低成本地改变模型底层行为。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">多维度行为解耦控制</strong>：能够独立识别并正交抑制与<strong style="color:#000;">安全审查</strong>、<strong style="color:#000;">冗余废话</strong>和<strong style="color:#000;">谄媚迎合</strong>相关的特定特征方向，实现细粒度的输出风格定制。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/p-e-w/heretic" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/p-e-w" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#9</span>
+                    <span class="project-title">stablyai/orca</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 192,164</span> | 
+                    <span>新增星标: 64,558 stars this month</span>
+                     | <span>语言: TypeScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>解决了开发者在规模化运行多种AI代理时面临的订阅成本高昂、跨端管理困难以及无法复用现有个人订阅账号的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>Orca定位为一款跨平台的AI代理编排框架，通过统一的调度层将用户的个人大模型订阅转化为可规模化运行的机器人舰队。其底层采用多端适配的运行时架构，支持在桌面、移动及远程服务器上无缝部署，实现对多种AI引擎的集中管理与任务分发。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">自带订阅</strong>复用机制：支持用户直接绑定现有的Claude、Grok等个人账号订阅来驱动<strong style="color:#000;">机器人舰队</strong>，从而绕过昂贵的官方API计费，大幅降低AI自动化成本。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">跨平台统一</strong>运行时：构建了覆盖桌面、移动和<strong style="color:#000;">远程服务器</strong>的分布式执行环境，确保AI代理任务能够在异构终端间实现<strong style="color:#000;">无缝调度</strong>与高可用运行。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/stablyai/orca" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/stablyai" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#10</span>
+                    <span class="project-title">openai/plugins</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 11,329</span> | 
+                    <span>新增星标: 2,840 stars this month</span>
+                     | <span>语言: JavaScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>OpenAI Plugins</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/openai/plugins" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/openai" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#11</span>
+                    <span class="project-title">anthropics/skills</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 209,108</span> | 
+                    <span>新增星标: 13,113 stars this month</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了AI智能体（Agent）生态中能力碎片化、技能难以跨平台复用以及缺乏标准化扩展机制的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>它构建了一个标准化的公共仓库与规范框架，专门用于定义、管理和共享AI Agent的模块化技能（Skills）。通过解耦核心推理引擎与外部执行能力，它使开发者能够以组件化的方式高效装配和扩展智能体的专业领域能力。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">标准化技能契约</strong>：确立了统一的技能定义接口与输入输出规范，确保异构技能能够与Agent调度中枢实现<strong style="color:#000;">无缝集成</strong>与互操作。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">模块化可插拔架构</strong>：支持技能组件的动态加载、独立版本控制与热插拔，赋予了智能体系统极高的<strong style="color:#000;">横向扩展性</strong>与<strong style="color:#000;">资产复用率</strong>。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/anthropics/skills" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/anthropics" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#12</span>
+                    <span class="project-title">jingyaogong/minimind</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 77,346</span> | 
+                    <span>新增星标: 11,949 stars this month</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/jingyaogong/minimind" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/jingyaogong" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#13</span>
+                    <span class="project-title">obra/superpowers</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 339,841</span> | 
+                    <span>新增星标: 23,443 stars this month</span>
+                     | <span>语言: Shell</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>An agentic skills framework & software development methodology that works.</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/obra/superpowers" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/obra" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#14</span>
+                    <span class="project-title">VoltAgent/awesome-design-md</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 142,065</span> | 
+                    <span>新增星标: 14,427 stars this month</span>
+                    
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了AI编码代理在生成前端界面时缺乏品牌设计规范约束，导致产出代码风格割裂且需大量人工微调的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>该项目通过提炼主流品牌设计系统的核心规范，将其转化为标准化的`DESIGN.md`上下文文件以供大模型读取。开发者只需将此文件放入项目根目录，即可引导AI编码代理自动生成符合特定设计系统约束的高保真UI代码。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">结构化设计上下文</strong>：将复杂的视觉规范与组件逻辑转化为AI友好的<strong style="color:#000;">Markdown格式</strong>，有效收敛大模型的生成空间并显著降低<strong style="color:#000;">UI幻觉率</strong>。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">零配置代理集成</strong>：采用<strong style="color:#000;">即插即用</strong>的文件注入机制，无需构建复杂的Prompt工程，AI代理即可自动感知并严格遵循<strong style="color:#000;">品牌设计系统</strong>输出高质量代码。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/VoltAgent/awesome-design-md" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/VoltAgent" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#15</span>
+                    <span class="project-title">mksglu/context-mode</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 42,161</span> | 
+                    <span>新增星标: 8,015 stars this month</span>
+                     | <span>语言: JavaScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/mksglu/context-mode" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/mksglu" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#16</span>
+                    <span class="project-title">LadybirdBrowser/ladybird</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 72,099</span> | 
+                    <span>新增星标: 5,219 stars this month</span>
+                     | <span>语言: Rust</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>该项目解决了现代浏览器市场被少数巨头引擎（如Blink和Gecko）垄断、底层代码极度臃肿且缺乏真正独立技术创新的行业痛点。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>Ladybird 是一款完全从零开始自研底层渲染与 JavaScript 引擎的真正独立的跨平台 Web 浏览器。它摒弃了所有现有的第三方浏览器内核，致力于通过现代化的架构提供更轻量、安全且不受巨头生态绑架的浏览体验。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;1. <strong style="color:#000;">完全自研内核</strong>：不依赖任何现有开源浏览器引擎，从零构建了包含 HTML/CSS 解析、布局渲染及 JS 执行的<strong style="color:#000;">全套底层 Web 引擎</strong>。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;2. <strong style="color:#000;">现代跨平台架构</strong>：彻底解耦了早期对特定操作系统的依赖，采用<strong style="color:#000;">现代 C++ 标准</strong>与跨平台图形抽象层，实现了多操作系统下的<strong style="color:#000;">原生高性能渲染</strong>。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/LadybirdBrowser/ladybird" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/LadybirdBrowser" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#17</span>
+                    <span class="project-title">kajisho5/ffmpeg-skill</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 17,492</span> | 
+                    <span>新增星标: 9,967 stars this month</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/kajisho5/ffmpeg-skill" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/kajisho5" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            </div>
+            
+            <div style="text-align: center; margin: 30px 0;">
+                <a href="index.html" style="display: inline-block; padding: 10px 20px; background-color: var(--primary-color); color: white; text-decoration: none; border-radius: 4px; font-size: 16px;">← 返回历史日报首页</a>
+            </div>
+            
+            <!-- 回到顶部和底部按钮 -->
+            <div class="nav-button top-button" onclick="window.scrollTo({top: 0, behavior: 'smooth'});">↑</div>
+            <div class="nav-button bottom-button" onclick="window.scrollTo({top: document.body.scrollHeight, behavior: 'smooth'});">↓</div>
+            
+            <!-- 移动端底部导航栏 -->
+            <div class="mobile-nav">
+                <a href="#" class="mobile-nav-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'});">回到顶部</a>
+                <a href="#footer" class="mobile-nav-btn">跳到底部</a>
+            </div>
+            
+            <div class="footer" id="footer">
+                <p>© 2026 GitHub Trending 日报 | 数据来源于 GitHub Trending</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
