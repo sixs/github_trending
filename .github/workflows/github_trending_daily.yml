@@ -59,7 +59,9 @@ jobs:
     - name: Run GitHub Trending Collector
       run: python scripts/main.py
       env:
-        DASHSCOPE_API_KEY: ${{ secrets.DASHSCOPE_API_KEY }}
+        LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+        LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+        LLM_MODEL: ${{ secrets.LLM_MODEL }}
         SERVER_URL: ${{ secrets.SERVER_URL }}
         SERVER_API_KEY: ${{ secrets.SERVER_API_KEY }}
         THUMB_ID: ${{ secrets.THUMB_ID }}

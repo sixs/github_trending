@@ -1,6 +1,5 @@
 import json
 import os
-import time
 from datetime import datetime, timedelta
 
 # 缓存文件路径
@@ -42,25 +41,31 @@ def is_cache_expired(timestamp):
         # 如果时间戳格式不正确，认为已过期
         return True
 
-def get_cached_summary(project_name):
-    """获取项目的缓存摘要"""
+def get_cached_summary(project_name, prompt_hash=None):
+    """
+    获取项目的缓存摘要
+    
+    已过期，或 prompt_hash 与当前系统提示词不一致（提示词已变更），均视为未命中。
+    """
     cache = load_cache()
     
     # 检查项目是否在缓存中
     if project_name in cache:
         project_data = cache[project_name]
         
-        # 检查缓存是否过期
-        if not is_cache_expired(project_data.get('timestamp', '')):
+        expired = is_cache_expired(project_data.get('timestamp', ''))
+        stale = prompt_hash is not None and project_data.get('prompt_hash') != prompt_hash
+        
+        if not expired and not stale:
             return project_data.get('summary', None)
         else:
-            # 缓存过期，从缓存中删除
+            # 缓存过期或提示词已变更，从缓存中删除
             del cache[project_name]
             save_cache(cache)
     
     return None
 
-def cache_summary(project_name, summary):
+def cache_summary(project_name, summary, prompt_hash=None):
     """缓存项目摘要"""
     cache = load_cache()
     
@@ -69,5 +74,7 @@ def cache_summary(project_name, summary):
         'summary': summary,
         'timestamp': datetime.now().isoformat()
     }
+    if prompt_hash:
+        cache[project_name]['prompt_hash'] = prompt_hash
     
     save_cache(cache)
