@@ -1,0 +1,1314 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Trending - 2026 / 12 / 31</title>
+    <style>
+        :root {
+            --primary-color: #0366d6;
+            --background-color: #f6f8fa;
+            --card-background: #ffffff;
+            --text-color: #333333;
+            --border-color: #e1e4e8;
+        }
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        html, body {
+            overflow-x: hidden; /* 防止横向滚动 */
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--background-color);
+        }
+        
+        /* 内容区域 */
+        .content {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .mobile-nav {
+            display: none;
+        }
+        
+        /* 移动端优化 */
+        @media screen and (max-width: 768px) {
+            .content {
+                padding: 10px;
+                width: 100%;
+            }
+            
+            .project {
+                padding: 15px;
+            }
+            
+            .project-title {
+                font-size: 20px;
+            }
+            
+            /* 在移动端隐藏圆形导航按钮 */
+            .nav-button {
+                display: none;
+            }
+        }
+        
+        /* 移动端底部导航栏 */
+        @media screen and (max-width: 768px) {
+            body {
+                padding-bottom: 70px;
+            }
+
+            .mobile-nav {
+                position: fixed;
+                bottom: 0;
+                left: 0;
+                width: 100%;
+                background-color: var(--card-background);
+                display: flex;
+                justify-content: space-around;
+                padding: 10px 0;
+                box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+                z-index: 1000;
+            }
+            
+            .mobile-nav-btn {
+                flex: 1;
+                text-align: center;
+                padding: 10px;
+                color: var(--primary-color);
+                text-decoration: none;
+                font-size: 14px;
+                border-radius: 4px;
+            }
+            
+            .mobile-nav-btn:hover {
+                background-color: #f0f0f0;
+            }
+        }
+        
+        .project {
+            background: var(--card-background);
+            margin-bottom: 20px;
+            padding: 20px;
+            border-radius: 6px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        
+        .project-title {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #24292e;
+        }
+        
+        .project-stats {
+            font-size: 14px;
+            color: #586069;
+            margin-bottom: 15px;
+        }
+        
+        .project-content {
+            margin-bottom: 15px;
+        }
+        
+        .project-link {
+            display: inline-block;
+            color: var(--primary-color);
+            text-decoration: none;
+            font-size: 14px;
+        }
+        
+        .project-link:hover {
+            text-decoration: underline;
+        }
+        
+        .section-title {
+            font-size: 28px;
+            font-weight: 600;
+            margin: 30px 0 20px 0;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--border-color);
+            color: #24292e;
+        }
+        
+        .rank-number {
+            font-size: 20px;
+            font-weight: bold;
+            color: #666;
+            margin-right: 10px;
+        }
+        
+        /* 回到顶部和底部按钮 */
+        .nav-button {
+            position: fixed;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            line-height: 50px;
+            font-size: 24px;
+            cursor: pointer;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+            z-index: 1000;
+            right: 20px;
+            /* 确保按钮不会超出视口导致滚动 */
+            max-width: calc(100vw - 20px);
+        }
+        
+        .top-button {
+            top: 50%;
+            transform: translateY(-100%);
+        }
+        
+        .bottom-button {
+            top: 58%;
+            transform: translateY(-100%);
+        }
+        
+        .nav-button:hover {
+            background-color: #0251a0;
+        }
+        
+        /* 页脚 */
+        .footer {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+            font-size: 14px;
+            border-top: 1px solid var(--border-color);
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div class="content">
+        <div style="text-align: center; margin-bottom: 20px; color: #666;">
+            <p>2026 / 12 / 31</p>
+        </div><div class="section-title">今日趋势</div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#1</span>
+                    <span class="project-title">cursor/plugins</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 32,998</span> | 
+                    <span>新增星标: 2,574 stars today</span>
+                     | <span>语言: TypeScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>想给 Cursor 编辑器扩展能力，却缺少统一的插件接口约定，也缺少官方实现可参照。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>仓库包含 Cursor 的 plugin specification 与官方插件，用 TypeScript 编写。规范给出插件应遵循的接口约定，官方插件则是对应的实现。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">插件规范</strong>：定义 Cursor 插件的接口约定，是编写新插件时的依据。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">官方插件</strong>：由官方维护的插件实现，可作为对接规范时的参考样本。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/cursor/plugins" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/cursor" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#2</span>
+                    <span class="project-title">0x0funky/agent-sprite-forge</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 14,979</span> | 
+                    <span>新增星标: 2,326 stars today</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>做 2D 游戏时，角色、动作、地图这些美术素材往往要一整套工具轮流处理，零散又耗时，很难只凭一句需求就拿到能用的成品。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>它提供一组面向 Agent 的 skill：输入一句请求，就能产出角色、动作、地图等 2D 游戏美术素材；现在，它还能进一步拼成可在浏览器里直接玩的完整小游戏。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">2D 素材生成</strong>：输入一句请求，就能产出角色、动作和地图等 2D 游戏美术素材。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">可玩成品</strong>：除单张素材外，它还能产出在浏览器里直接运行的完整小游戏。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/0x0funky/agent-sprite-forge" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/0x0funky" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#3</span>
+                    <span class="project-title">mattpocock/skills</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 362,588</span> | 
+                    <span>新增星标: 1,689 stars today</span>
+                     | <span>语言: Shell</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>编程 Agent 的技能配置多散落在个人的 `.agents` 目录里；想复刻他人工作流时，往往找不到可参考的现成样例。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>这是作者把自己 `.agents` 目录里的 Agent 技能直接公开的合集，以 Shell 为主，可照着结构移植到自己的 Agent 环境。它属于个人配置的开放分享，不是重新实现的框架。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">直接可用</strong>：从作者实际在用的目录导出，内容未经二次包装或裁剪。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">Shell 为主</strong>：脚本可直接执行或改写，便于接入本地 Agent 工具链。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/mattpocock/skills" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/mattpocock" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#4</span>
+                    <span class="project-title">OpenBMB/VoxCPM</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 46,841</span> | 
+                    <span>新增星标: 495 stars today</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>多语言语音合成常依赖离散 tokenizer 和多阶段流程，音色细节容易在中间表示中损耗。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>一个 Python 的 TTS 模型，以 tokenizer-free 的端到端方式直接建模语音信号，同一套权重覆盖多语言合成、音色设计与声音克隆三类任务。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">Tokenizer-Free</strong>：不经过离散语音 token 中转，端到端直接建模音频。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">声音克隆与设计</strong>：支持贴近原声的克隆，也可按描述创造新音色。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/OpenBMB/VoxCPM" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/OpenBMB" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#5</span>
+                    <span class="project-title">pbakaus/impeccable</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 134,148</span> | 
+                    <span>新增星标: 1,065 stars today</span>
+                     | <span>语言: Rust</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>AI 编码代理生成的界面往往千篇一律，缺少表达设计意图的手段，只能靠肉眼判断好坏。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>这是一个 Rust 实现的工具，为 coding agent 提供一套设计词汇：polish、bolder 用于调整产出方向，critique、audit 用于审查界面，目标是在交付前拦下千篇一律的 AI 设计。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">指令词调控</strong>：用 polish、bolder 等词汇直接调整生成方向与力度。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">产出审查</strong>：critique、audit 用于产出前后的设计审查，拦截 AI slop。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/pbakaus/impeccable" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/pbakaus" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#6</span>
+                    <span class="project-title">BitterSecurity/Decepticon</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 32,286</span> | 
+                    <span>新增星标: 2,052 stars today</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>红队演练与授权渗透测试中，侦察、利用等步骤常需人工逐条执行命令，自动化编排仍靠临时脚本拼接。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>一个用 Python 编写的自主式攻击 Agent，面向红队场景：把攻击流程交给 Agent 自行规划和推进，而不是由人逐步下达指令。它定位为红队作业工具，具体能力边界需查看文档确认。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">自主执行</strong>：由 Agent 自行推进攻击步骤，减少人工逐条敲命令。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">Python 实现</strong>：以 Python 编写，便于按需扩展和接入现有红队脚本。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/BitterSecurity/Decepticon" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/BitterSecurity" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#7</span>
+                    <span class="project-title">infiniflow/ragflow</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 97,285</span> | 
+                    <span>新增星标: 635 stars today</span>
+                     | <span>语言: Go</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>搭 RAG 应用时，文档处理、检索与上下文组装常要自行拼接，缺少统一的数据层。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>项目以 Go 实现，把 RAG 引擎做成 agent 原生的数据库，定位为上下文基础设施：检索不限于问答环节，而是为 agent 提供数据的存储层。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">Agent 原生数据库</strong>：以数据库形态承载检索与上下文，供 agent 直接取用。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">上下文基础设施</strong>：从 RAG 引擎演进而来，覆盖检索到上下文供给的链路。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/infiniflow/ragflow" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/infiniflow" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#8</span>
+                    <span class="project-title">thisnick/agent-wechat</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 5,789</span> | 
+                    <span>新增星标: 1,024 stars today</span>
+                     | <span>语言: HTML</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>微信官方没有开放接口，想从命令行、脚本或 AI Agent 里操作微信，缺少可用入口。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>用 Rust 编写的微信客户端替代实现，同一套能力同时提供桌面端、CLI 和 API 三种入口，并面向 AI Agent（OpenClaw）开放接入。适合需要把微信操作纳入自有工具链或 Agent 流程的场景。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">多入口</strong>：同一客户端可作为桌面应用、命令行工具或 API 使用。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">Agent 接入</strong>：为 AI Agent（OpenClaw）提供微信侧的操作接口。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/thisnick/agent-wechat" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/thisnick" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#9</span>
+                    <span class="project-title">coreyhaines31/marketingskills</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 70,045</span> | 
+                    <span>新增星标: 313 stars today</span>
+                     | <span>语言: JavaScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>让 Claude Code 等 AI agent 直接承担营销工作，免去每次从零撰写提示词的重复劳动。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>仓库把营销工作拆成可复用的 skill 单元，覆盖 CRO、文案写作、SEO、数据分析与增长工程，供 Claude Code 和其他 AI agent 加载使用。相关脚本以 JavaScript 编写。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">技能模块化</strong>：按营销场景拆分 skill，AI agent 可按需加载对应模块。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">多场景覆盖</strong>：CRO、SEO、文案、分析、增长工程各有独立能力。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/coreyhaines31/marketingskills" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/coreyhaines31" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#10</span>
+                    <span class="project-title">opendatalab/MinerU</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 89,883</span> | 
+                    <span>新增星标: 403 stars today</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>PDF、Office 文档格式复杂，直接提供给 LLM 时格式容易错乱，需要先转成结构清晰的文本。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>一个 Python 工具，把复杂文档解析成 Markdown 或 JSON，供 Agentic 工作流使用。它的定位是文档预处理环节，而不是检索或问答应用。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">复杂文档解析</strong>：处理 PDF、Office 等多格式文档，转为结构化文本。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">双输出格式</strong>：可输出 LLM 易读的 Markdown 或便于程序处理的 JSON。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/opendatalab/MinerU" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/opendatalab" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#11</span>
+                    <span class="project-title">firecrawl/firecrawl</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 226,541</span> | 
+                    <span>新增星标: 515 stars today</span>
+                     | <span>语言: TypeScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>Agent 要联网获取知识，但把网页等内容接进模型流程并不顺手，缺少统一的知识接入层。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>这是一个 TypeScript 编写的知识基础设施，把 Agent 连接到 Web 内容与名为 Alexandria 的资料库。定位是外部知识的接入层，而不是 Agent 应用框架。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">Agent 联网</strong>：为 Agent 接入 Web 内容，作为其外部知识来源。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">Alexandria 资料库</strong>：接入官方资料库，补充 Web 之外的其余知识。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/firecrawl/firecrawl" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/firecrawl" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#12</span>
+                    <span class="project-title">obra/superpowers</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 346,212</span> | 
+                    <span>新增星标: 541 stars today</span>
+                     | <span>语言: Shell</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>为编码 Agent 准备可反复使用的技能，并约定它参与开发流程的方式，避免每次从零搭建。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>自述将其定位为 agentic skills 框架与软件开发方法论的组合：一方面提供 Agent 可以使用的技能，另一方面给出配套的开发流程。仓库主语言是 Shell，具体技能内容与接入方式需要进入仓库查看。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">技能封装</strong>：把 Agent 可复用的能力整理成 skills 形式交付。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">方法论配套</strong>：除了技能集合，还同时提供一套软件开发方法论。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/obra/superpowers" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/obra" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#13</span>
+                    <span class="project-title">physicsdolphin/nv-uefi-unlocker</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 6,167</span> | 
+                    <span>新增星标: 1,170 stars today</span>
+                     | <span>语言: Rust</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>NVIDIA GPU 的 Resizable BAR、GPC/TPC 等配置受固件限制，跨系统解锁困难。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>Rust 写的 UEFI pre-driver 工具，在驱动加载前解锁 SS、Resizable BAR、GPC/TPC 等配置；已在 RTX 20/30/40 与 GTX 16 系列验证。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">跨系统支持</strong>：面向 Windows、Linux、Hackintosh 等 EFI 启动系统。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">分阶段链路</strong>：SEC2→FWSEC/WPR2→签名Booter→falcgen-payload。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/physicsdolphin/nv-uefi-unlocker" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/physicsdolphin" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#14</span>
+                    <span class="project-title">yushui2022/Moltskin-Browser</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 2,878</span> | 
+                    <span>新增星标: 520 stars today</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>多账号运营和 AI Agent 自动化都需要浏览器环境，但默认指纹一致、账户环境互相污染，容易被关联识别。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>基于打过补丁的 Chromium 做指纹伪装，各 profile 的会话与指纹相互隔离，并可绑定独立代理出口。同时提供本地运行环境，供 Claude、GPT/Codex 等 Agent 经 MCP 驱动浏览器。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">指纹隔离</strong>：每个 profile 的指纹与登录态各自独立，互不串号。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">Agent 运行时</strong>：本地运行环境，支持 Claude、GPT/Codex 及 MCP 接入。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/yushui2022/Moltskin-Browser" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/yushui2022" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#15</span>
+                    <span class="project-title">NousResearch/hermes-agent</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 278,315</span> | 
+                    <span>新增星标: 776 stars today</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>自述仅一句「随你成长的 Agent」，面向希望 agent 长期贴合自身使用习惯的场景，具体能力需进仓库确认。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>仓库 Hermes-agent 由 NousResearch 维护，主语言为 Python。公开自述未说明技术路线和架构，从命名看是一个通用 Agent 项目。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">Python 实现</strong>：以 Python 为主开发语言，便于接入现有 Python 技术栈与工具链。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">Hermes 命名</strong>：与 NousResearch 的 Hermes 模型系列同名，是否配套使用需进仓库确认。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/NousResearch/hermes-agent" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/NousResearch" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#16</span>
+                    <span class="project-title">togg53192-cmd/jailbreaks</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 33,149</span> | 
+                    <span>新增星标: 1,164 stars today</span>
+                    
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>对话模型普遍设有安全限制，想测试这些边界时，往往需要现成的越狱输入样本作参考。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>这是一份作者个人整理的 jailbreak 清单，把发布过的越狱提示词逐条罗列出来。自述中没有提到框架、工具或运行方式，它的定位就是一个用来翻阅、取用的文本合集。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">提示词合集</strong>：以清单的形式收录作者发布的越狱输入原文。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">纯文本参考</strong>：自述不涉及代码、依赖或安装，以阅读和摘取为主。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/togg53192-cmd/jailbreaks" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/togg53192-cmd" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div><div class="section-title">本周热门</div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#1</span>
+                    <span class="project-title">Thysrael/Horizon</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 24,635</span> | 
+                    <span>新增星标: 8,288 stars this week</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>信息源太多，新闻里噪音常盖过重点，缺一个只呈现自己关心内容的个人化信息入口。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>一个用 Python 写的个人新闻雷达，借助 AI 对信息流做筛选和聚合，目标是少噪音、多信号。定位是个人自用的资讯入口，而不是通用新闻平台。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">AI 筛选</strong>：由模型判断内容是否相关，过滤掉无关条目。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">个人化雷达</strong>：围绕自己的关注方向组织内容，形成专属信息流。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/Thysrael/Horizon" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/Thysrael" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#2</span>
+                    <span class="project-title">0x0funky/agent-sprite-forge</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 14,979</span> | 
+                    <span>新增星标: 7,338 stars this week</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>做 2D 游戏时，角色、动作、地图这些美术素材往往要一整套工具轮流处理，零散又耗时，很难只凭一句需求就拿到能用的成品。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>它提供一组面向 Agent 的 skill：输入一句请求，就能产出角色、动作、地图等 2D 游戏美术素材；现在，它还能进一步拼成可在浏览器里直接玩的完整小游戏。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">2D 素材生成</strong>：输入一句请求，就能产出角色、动作和地图等 2D 游戏美术素材。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">可玩成品</strong>：除单张素材外，它还能产出在浏览器里直接运行的完整小游戏。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/0x0funky/agent-sprite-forge" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/0x0funky" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#3</span>
+                    <span class="project-title">kalil0321/reverse-api-engineer</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 16,183</span> | 
+                    <span>新增星标: 7,506 stars this week</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>目标网站没有公开 API 或接口文档时，只能靠抓包逐个尝试接口，再手写调用代码，重复且容易出错。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>一个 Python 项目，配合 Claude Code、Codex、Cursor、OpenCode 这类编码 Agent 使用，把目标网站逆向成带类型定义的 API 客户端。它更像是 Agent 的一条操作流程，不是运行时依赖库。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">类型化客户端</strong>：产出带类型标注的 API 客户端代码，不只是零散请求。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">Agent 集成</strong>：适配 Claude Code、Codex、Cursor、OpenCode 四种编码工具。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/kalil0321/reverse-api-engineer" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/kalil0321" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#4</span>
+                    <span class="project-title">NVIDIA/NOCA</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 15,011</span> | 
+                    <span>新增星标: 4,788 stars this week</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>桌面、浏览器和终端的重复操作难以自动化，脚本也通常难以覆盖图形界面和跨应用流程。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>NVIDIA 开源的 computer-use agent，通过 CLI 驱动远程目标机上的桌面、浏览器和终端操作。它让 agent 在独立环境中执行真实工作流，避免直接操作用户本机。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">三类操作目标</strong>：桌面界面、浏览器和终端操作统一在 agent 的一份流程中执行。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">隔离目标机</strong>：操作在独立机器上执行，与用户本机环境隔开。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/NVIDIA/NOCA" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/NVIDIA" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#5</span>
+                    <span class="project-title">nextlevelbuilder/ui-ux-pro-max-skill</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 176,758</span> | 
+                    <span>新增星标: 8,594 stars this week</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>AI 生成的界面往往缺乏统一的设计判断，代码有了，专业 UI/UX 水准却没有。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>这是一个以 skill 形式交给 AI 助手的设计知识模块，让它在构建界面时具备设计判断力。项目用 Python 实现，面向的 UI/UX 场景覆盖多个平台。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">设计能力注入</strong>：把设计规范封装成 AI 可调用的 skill，而不是单独的工具。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">多平台覆盖</strong>：面向多个平台的界面构建场景，不局限于单一端。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/nextlevelbuilder" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#6</span>
+                    <span class="project-title">Panniantong/Agent-Reach</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 131,340</span> | 
+                    <span>新增星标: 8,092 stars this week</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>AI Agent 想读取网络内容，却要为各平台单独申请 API、管理配额并承担费用。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>这是一个 Python 命令行工具，让 Agent 直接读取并搜索多个平台的内容，项目自述无需支付 API 费用。它把多个平台的接入方式统一到同一个 CLI 入口，面向需要获取实时外部信息的 Agent 场景。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">多平台读取与搜索</strong>：覆盖 Twitter、Reddit、YouTube、GitHub、Bilibili 与小红书。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">零 API 费用</strong>：按项目自述，通过 CLI 接入时不需要为各平台 API 付费。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/Panniantong/Agent-Reach" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/Panniantong" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#7</span>
+                    <span class="project-title">opendatalab/MinerU</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 89,883</span> | 
+                    <span>新增星标: 3,770 stars this week</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>PDF、Office 文档格式复杂，直接提供给 LLM 时格式容易错乱，需要先转成结构清晰的文本。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>一个 Python 工具，把复杂文档解析成 Markdown 或 JSON，供 Agentic 工作流使用。它的定位是文档预处理环节，而不是检索或问答应用。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">复杂文档解析</strong>：处理 PDF、Office 等多格式文档，转为结构化文本。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">双输出格式</strong>：可输出 LLM 易读的 Markdown 或便于程序处理的 JSON。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/opendatalab/MinerU" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/opendatalab" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#8</span>
+                    <span class="project-title">sergebulaev/linkedin-skills</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 9,639</span> | 
+                    <span>新增星标: 2,790 stars this week</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>在 LinkedIn 上持续输出内容时，帖子容易写出 AI 腔，评论难被注意到，选题和发布节奏也只能手动处理。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>这套 12 个 Claude Code 与 Codex skill 可以在本地终端直接调用，覆盖写帖、写评论、分析 feed 和安排发布节奏。项目使用 Python 实现，采用 MIT 协议。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">拟人化内容生成</strong>：写 LinkedIn 帖子和评论，让文字听起来像真人而非 AI。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">feed 分析与发布节奏</strong>：分析你的 feed，并据此安排持续的发布节奏。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/sergebulaev/linkedin-skills" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/sergebulaev" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#9</span>
+                    <span class="project-title">hacksider/Deep-Live-Cam</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 103,597</span> | 
+                    <span>新增星标: 2,399 stars this week</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>换脸和视频 deepfake 通常得准备多张素材、走复杂流程，这个项目把它压缩成一张图加一次点击。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>Python 写的实时换脸工具，用单张人脸图片即可驱动画面中的脸部替换。定位是开箱即用的视频与实时画面 deepfake，而不是供二次开发的研究型框架。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">单图驱动</strong>：一张人脸图片即可作为换脸来源，无需成组的多角度素材。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">实时与一键</strong>：支持实时画面换脸，视频 deepfake 简化为一次操作。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/hacksider/Deep-Live-Cam" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/hacksider" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#10</span>
+                    <span class="project-title">anhao/ai-pose-gallery-zh</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 13,434</span> | 
+                    <span>新增星标: 2,377 stars this week</span>
+                     | <span>语言: TypeScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>用 AI 画同一个角色时，缺少可复用的三视图和姿势参考，找素材、拼提示词都很费时。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>TypeScript 实现的角色参考工作台，内置 1000 张原创设定图（三视图 + 服装拆解）、姿势深度图与服饰头像素材，可调用 GPT Image、Gemini、Qwen 等模型出图。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">四类素材库</strong>：角色设定图、姿势深度图、服饰与头像混在同一工作台里选取。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">ComfyUI 插件</strong>：这四类素材与生成流程也可作为插件接入 ComfyUI。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/anhao/ai-pose-gallery-zh" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/anhao" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#11</span>
+                    <span class="project-title">Gamer92000/echo-dot-assist</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 4,715</span> | 
+                    <span>新增星标: 1,662 stars this week</span>
+                     | <span>语言: C</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>闲置的 Echo 音箱完全依赖 Alexa 云服务，无法接入 Home Assistant 做本地语音助手。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>一个 C 写的守护进程，可在 Echo Dot 2/3 和 Echo 2 上运行：它保留原厂麦克风处理与唤醒词引擎，只把 Alexa 后端替换成用 ESPHome 或 Wyoming 协议接入 Home Assistant 的本地实现。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">复用原厂硬件</strong>：唤醒词和麦克风阵列处理仍由 Echo 原有系统完成，只更换后端。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">多房间音乐</strong>：可兼作蓝牙音箱和蓝牙代理，配合 Music Assistant 组网，全程不经过云。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/Gamer92000/echo-dot-assist" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/Gamer92000" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#12</span>
+                    <span class="project-title">BitterSecurity/Decepticon</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 32,286</span> | 
+                    <span>新增星标: 8,483 stars this week</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>红队演练与授权渗透测试中，侦察、利用等步骤常需人工逐条执行命令，自动化编排仍靠临时脚本拼接。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>一个用 Python 编写的自主式攻击 Agent，面向红队场景：把攻击流程交给 Agent 自行规划和推进，而不是由人逐步下达指令。它定位为红队作业工具，具体能力边界需查看文档确认。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">自主执行</strong>：由 Agent 自行推进攻击步骤，减少人工逐条敲命令。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">Python 实现</strong>：以 Python 编写，便于按需扩展和接入现有红队脚本。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/BitterSecurity/Decepticon" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/BitterSecurity" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#13</span>
+                    <span class="project-title">Leonxlnx/cinetic</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 16,454</span> | 
+                    <span>新增星标: 5,078 stars this week</span>
+                     | <span>语言: TypeScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>产品发布片和动效通常靠剪辑软件手工完成，而用代码来表现镜头与节奏很困难，agent 也难以介入。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>这是一个 TypeScript 项目，用代码描述镜头编排和动效，产出 cinematic launch film 与 motion design。它的使用方式是把“导演”交给 coding agent，由它在项目中编写并迭代成片。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">代码即分镜</strong>：用 TypeScript 描述镜头和运动，不依赖时间线拖拽。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">Agent 执导</strong>：面向 coding agent 工作流，由 agent 写脚本并迭代影片。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/Leonxlnx/cinetic" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/Leonxlnx" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div><div class="section-title">月度榜单</div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#1</span>
+                    <span class="project-title">BitterSecurity/Decepticon</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 32,286</span> | 
+                    <span>新增星标: 24,528 stars this month</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>红队演练与授权渗透测试中，侦察、利用等步骤常需人工逐条执行命令，自动化编排仍靠临时脚本拼接。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>一个用 Python 编写的自主式攻击 Agent，面向红队场景：把攻击流程交给 Agent 自行规划和推进，而不是由人逐步下达指令。它定位为红队作业工具，具体能力边界需查看文档确认。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">自主执行</strong>：由 Agent 自行推进攻击步骤，减少人工逐条敲命令。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">Python 实现</strong>：以 Python 编写，便于按需扩展和接入现有红队脚本。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/BitterSecurity/Decepticon" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/BitterSecurity" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#2</span>
+                    <span class="project-title">Leonxlnx/cinetic</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 16,454</span> | 
+                    <span>新增星标: 14,739 stars this month</span>
+                     | <span>语言: TypeScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>产品发布片和动效通常靠剪辑软件手工完成，而用代码来表现镜头与节奏很困难，agent 也难以介入。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>这是一个 TypeScript 项目，用代码描述镜头编排和动效，产出 cinematic launch film 与 motion design。它的使用方式是把“导演”交给 coding agent，由它在项目中编写并迭代成片。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">代码即分镜</strong>：用 TypeScript 描述镜头和运动，不依赖时间线拖拽。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">Agent 执导</strong>：面向 coding agent 工作流，由 agent 写脚本并迭代影片。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/Leonxlnx/cinetic" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/Leonxlnx" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#3</span>
+                    <span class="project-title">google-gemini/demolab</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 12,133</span> | 
+                    <span>新增星标: 9,640 stars this month</span>
+                     | <span>语言: JavaScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>复现 Gemini 官方 demo 时缺少现成的 prompt、技能素材和构建脚本，往往只能自行摸索。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>仓库集中存放构建 Gemini 模型演示所需的 Skills、prompts 和脚本，供直接取用和复现。以 JavaScript 为主要语言，面向可交互的演示场景。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">Prompt 与 Skills 集合</strong>：提示词与技能定义与演示一起存放，可直接复用。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">可复现脚本</strong>：附带构建与运行脚本，用于还原演示效果。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/google-gemini/demolab" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/google-gemini" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#4</span>
+                    <span class="project-title">jesdga95/basalt</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 11,269</span> | 
+                    <span>新增星标: 8,831 stars this month</span>
+                     | <span>语言: C++</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>在本地运行大模型时，通用推理引擎未必能充分利用新架构 GPU 的算力，而 NVIDIA Blackwell 上又缺少针对性优化。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>这是一个用 C++ 编写的本地推理引擎，专门针对 NVIDIA Blackwell 架构做优化。它定位于自部署场景下的推理运行时，而不是面向云端服务的推理框架。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">Blackwell 定向优化</strong>：围绕 NVIDIA Blackwell 架构特性优化推理执行路径。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">本地自托管</strong>：用 C++ 实现，不需要云端 API，可部署在自有 GPU 环境中。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/jesdga95/basalt" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/jesdga95" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#5</span>
+                    <span class="project-title">BaaRai/ARTEX</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 59,979</span> | 
+                    <span>新增星标: 34,314 stars this month</span>
+                     | <span>语言: Go</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>自动化渗透测试常依赖云端服务或绑定特定模型，扫描结果难以复核，自建和审计都不方便。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>用 Go 编写的自托管 AI 自主渗透测试系统，可接入任意模型，并输出带证据的发现项，便于事后逐条核查。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">模型无关</strong>：可接入任意模型，不绑定单一厂商，随模型升级替换。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">证据支撑</strong>：发现项附带证据，便于复核结果并减少误报。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/BaaRai/ARTEX" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/BaaRai" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#6</span>
+                    <span class="project-title">langbot-app/LangBot</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 28,142</span> | 
+                    <span>新增星标: 8,916 stars this month</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>想在微信、飞书、钉钉等聊天平台部署 AI 机器人，通常要自己处理平台接入、模型调用与知识库。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>这是一个 Python 项目，把 AI Agent 接进微信、飞书、钉钉、QQ、Discord 等聊天平台，并在同一套框架里组织模型、Workflow、知识库和插件。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">多平台机器人</strong>：支持接入微信、飞书、钉钉、QQ、Discord、Slack 等平台。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">模型与工作流</strong>：可接 DeepSeek、Dify、n8n、Coze、Ollama 等。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/langbot-app/LangBot" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/langbot-app" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#7</span>
+                    <span class="project-title">stablyai/orca</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 226,447</span> | 
+                    <span>新增星标: 81,784 stars this month</span>
+                     | <span>语言: TypeScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>手上已有 Claude Code、Codex 这类订阅，却只能单机单会话地用，想并行跑一批 Agent 任务没有现成办法。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>一个 TypeScript 写的 bot 编排工具，把你自己现有的 Claude Code、Grok、Agy、Codex 订阅接进来，批量调度一组 bot 干活。它同时提供桌面端、移动端和远端 runtime 三种运行方式。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">自带订阅驱动</strong>：直接复用你现有的 Claude Code、Codex 等订阅账号来驱动这组 bot。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">多端与远端 runtime</strong>：桌面端、移动端均可操控，任务也可以放到远端 runtime 上执行。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/stablyai/orca" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/stablyai" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#8</span>
+                    <span class="project-title">openai/plugins</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 13,674</span> | 
+                    <span>新增星标: 5,336 stars this month</span>
+                     | <span>语言: JavaScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>想让 ChatGPT 接入外部服务的开发者，需要知道插件如何定义、如何被调用，这个仓库提供 OpenAI 插件相关的 JavaScript 代码。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>项目自述只有「OpenAI Plugins」一句，主语言是 JavaScript；从组织名和仓库名看，它是 OpenAI 插件机制的实现代码，具体接口和用法还需要进入仓库阅读代码与文档来确认。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">JavaScript 实现</strong>：插件相关代码以 JavaScript 编写，便于接入 JS/Node 技术栈。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">插件机制参考</strong>：围绕 OpenAI 插件如何定义和调用组织代码，可用于对照实现。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/openai/plugins" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/openai" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#9</span>
+                    <span class="project-title">VoltAgent/awesome-design-md</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 149,448</span> | 
+                    <span>新增星标: 20,045 stars this month</span>
+                    
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>用 coding agent 生成界面时，想让它贴近某个品牌的视觉风格，却缺少现成可用的设计规范文档。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>这里收录一批热门品牌设计系统的 DESIGN.md 分析文档，放进项目后由 coding agent 读取，并按同样风格生成 UI。它提供的是文字化的设计规范素材，并不包含组件代码或主题包。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">按品牌整理</strong>：把各大设计系统拆成单份 Markdown 文档，可直接取用。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">面向 coding agent</strong>：文档作为上下文输入，让生成的界面风格保持一致。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/VoltAgent/awesome-design-md" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/VoltAgent" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#10</span>
+                    <span class="project-title">Thysrael/Horizon</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 24,635</span> | 
+                    <span>新增星标: 9,290 stars this month</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>信息源太多，新闻里噪音常盖过重点，缺一个只呈现自己关心内容的个人化信息入口。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>一个用 Python 写的个人新闻雷达，借助 AI 对信息流做筛选和聚合，目标是少噪音、多信号。定位是个人自用的资讯入口，而不是通用新闻平台。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">AI 筛选</strong>：由模型判断内容是否相关，过滤掉无关条目。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">个人化雷达</strong>：围绕自己的关注方向组织内容，形成专属信息流。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/Thysrael/Horizon" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/Thysrael" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#11</span>
+                    <span class="project-title">0x0funky/agent-sprite-forge</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 14,979</span> | 
+                    <span>新增星标: 8,223 stars this month</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>做 2D 游戏时，角色、动作、地图这些美术素材往往要一整套工具轮流处理，零散又耗时，很难只凭一句需求就拿到能用的成品。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>它提供一组面向 Agent 的 skill：输入一句请求，就能产出角色、动作、地图等 2D 游戏美术素材；现在，它还能进一步拼成可在浏览器里直接玩的完整小游戏。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">2D 素材生成</strong>：输入一句请求，就能产出角色、动作和地图等 2D 游戏美术素材。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">可玩成品</strong>：除单张素材外，它还能产出在浏览器里直接运行的完整小游戏。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/0x0funky/agent-sprite-forge" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/0x0funky" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#12</span>
+                    <span class="project-title">kalil0321/reverse-api-engineer</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 16,183</span> | 
+                    <span>新增星标: 11,142 stars this month</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>目标网站没有公开 API 或接口文档时，只能靠抓包逐个尝试接口，再手写调用代码，重复且容易出错。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>一个 Python 项目，配合 Claude Code、Codex、Cursor、OpenCode 这类编码 Agent 使用，把目标网站逆向成带类型定义的 API 客户端。它更像是 Agent 的一条操作流程，不是运行时依赖库。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">类型化客户端</strong>：产出带类型标注的 API 客户端代码，不只是零散请求。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">Agent 集成</strong>：适配 Claude Code、Codex、Cursor、OpenCode 四种编码工具。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/kalil0321/reverse-api-engineer" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/kalil0321" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#13</span>
+                    <span class="project-title">google-gemini/gemini-skills</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 8,794</span> | 
+                    <span>新增星标: 3,922 stars this month</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>用 Gemini API 做开发时，接口调用、SDK 用法和模型与 Agent 交互的实践分散在各处，缺少可复用参考。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>仓库以 Python 组织内容，围绕 Gemini API、官方 SDK 以及模型与 Agent 之间的交互场景提供“skills”，使用时需要配合 Gemini API 环境。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">API 与 SDK 并重</strong>：内容同时覆盖 Gemini API 调用与 SDK 使用。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">Agent 交互场景</strong>：针对模型与 Agent 交互提供可直接对照的实践，不涉及训练部署。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/google-gemini/gemini-skills" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/google-gemini" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#14</span>
+                    <span class="project-title">mksglu/context-mode</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 45,372</span> | 
+                    <span>新增星标: 11,002 stars this month</span>
+                     | <span>语言: JavaScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>编码 Agent 的输出会把上下文窗口塞满，既挤占可推理空间，又推高调用成本。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>本地运行的 JavaScript 插件：工具输出会先写入沙箱，而不是进入上下文；Agent 再按需检索取用。已适配 Claude Code、Codex、Gemini CLI 等十余种客户端。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">SQLite FTS5 检索</strong>：输出存入 SQLite 数据库并建立全文索引，Agent 按需查询片段。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">本地零遥测</strong>：数据不出本机，插件免费且不上报使用数据。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/mksglu/context-mode" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/mksglu" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#15</span>
+                    <span class="project-title">ccch1mneyyy/dsh-Go</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 86,231</span> | 
+                    <span>新增星标: 53,636 stars this month</span>
+                     | <span>语言: Dart</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>把 Claude Code、Codex 等编码 Agent 搬进手机，解决离开电脑后会话无法继续的问题。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>这是一个用 Dart 编写的移动端应用，既能在手机本机运行 DeepSeek Harness 等 Agent，也能遥控电脑上的 Agent 会话。它定位为随身访问 Agent 的入口，并非新的模型或 Agent 框架。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">本机运行 Agent</strong>：在手机端直接运行 DeepSeek Harness 等 Agent。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">远程遥控电脑</strong>：用手机连接并操作电脑上的 Claude Code、Codex、Antigravity 会话。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/ccch1mneyyy/dsh-Go" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/ccch1mneyyy" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#16</span>
+                    <span class="project-title">thesysdev/openui</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 28,870</span> | 
+                    <span>新增星标: 13,209 stars this month</span>
+                     | <span>语言: TypeScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>让 LLM 的输出不止于文本，而能直接生成可交互界面，但各家实现互不兼容，缺少公开约定。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>这是一个用 TypeScript 实现的 Generative UI 开放标准，用规范形式约定模型输出与前端界面之间的接口，供不同模型和框架共同遵循。定位偏向标准与工具层，并非开箱即用的应用。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">开放标准</strong>：以规范定义 Generative UI 的接口约定，不绑定单一模型或框架。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">TypeScript 实现</strong>：以 TypeScript 承载规范与类型定义，便于前端项目接入。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/thesysdev/openui" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/thesysdev" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#17</span>
+                    <span class="project-title">MengTo/Skills</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 14,755</span> | 
+                    <span>新增星标: 6,176 stars this month</span>
+                     | <span>语言: HTML</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>设计师和非工程背景的构建者想用 AI 编程 agent 做应用和游戏，但缺少针对设计场景的现成能力和工作流。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>仓库收录了一批面向 Codex、Claude、Cursor 等 AI 编程 agent 的 skills，也就是可复用的技能说明，让 agent 在这些场景下按既定流程工作；内容源自 DesignCode 的 AI 工具课程。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">面向设计师</strong>：技能主题围绕用 AI 工具构建应用与游戏，而非通用后端工程。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">多 agent 通用</strong>：面向 Codex、Claude、Cursor 等 AI 编程 agent，可直接加载并按流程执行。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/MengTo/Skills" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/MengTo" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#18</span>
+                    <span class="project-title">wondelai/skills</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 4,822</span> | 
+                    <span>新增星标: 1,922 stars this month</span>
+                     | <span>语言: Shell</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>想把书里的方法论用到实际工作里，却缺少能直接交给 AI agent 执行的现成技能包。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>这是一套用 Shell 分发的 agent skills 集合，围绕商业、设计与编码问题，把知名书籍中的方法整理成可供 AI agent 调用的技能，共 67 个，其中 14 个是引导式项目。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">多 agent 通用</strong>：面向 Claude、ChatGPT、Codex、Gemini、Cursor 等主流 agent。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">书籍方法论</strong>：技能内容取材于知名商业、设计与编程著作中的方法。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/wondelai/skills" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/wondelai" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#19</span>
+                    <span class="project-title">cursor/plugins</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 32,998</span> | 
+                    <span>新增星标: 11,475 stars this month</span>
+                     | <span>语言: TypeScript</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>想给 Cursor 编辑器扩展能力，却缺少统一的插件接口约定，也缺少官方实现可参照。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>仓库包含 Cursor 的 plugin specification 与官方插件，用 TypeScript 编写。规范给出插件应遵循的接口约定，官方插件则是对应的实现。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">插件规范</strong>：定义 Cursor 插件的接口约定，是编写新插件时的依据。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">官方插件</strong>：由官方维护的插件实现，可作为对接规范时的参考样本。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/cursor/plugins" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/cursor" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#20</span>
+                    <span class="project-title">shanraisshan/claude-code-best-practice</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 77,147</span> | 
+                    <span>新增星标: 7,784 stars this month</span>
+                     | <span>语言: HTML</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>用 Claude Code 写代码容易停留在随手试的「vibe coding」阶段，缺少把 agent 稳定用起来的成体系做法。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>这是一个用 HTML 组织的实践型文档仓库，内容围绕如何从随手式 vibe coding 过渡到更有章法的 agentic engineering，可直接阅读，不含可安装的工具代码。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">实践导向</strong>：整理 Claude Code 的使用经验与做法，而非工具或框架源码。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">网页形式</strong>：内容以 HTML 呈现，浏览器打开即可逐页查阅。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/shanraisshan/claude-code-best-practice" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/shanraisshan" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#21</span>
+                    <span class="project-title">unslothai/unsloth</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 86,054</span> | 
+                    <span>新增星标: 5,623 stars this month</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>想在本地跑通并微调 LLM 或扩散模型，往往需要针对不同模型和权重格式反复折腾环境。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>这是一个 Python 工具，面向本地运行与训练两类场景，兼容 GGUF、MLX 等权重格式，涵盖 Qwen、DeepSeek、Gemma、FLUX 等模型家族，无需为每个模型单独搭一套流程。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">运行与训练一体</strong>：同一套工具同时覆盖本地推理和模型微调，不必来回切换技术栈。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">格式与模型覆盖</strong>：支持 GGUF、MLX 格式，覆盖文本 LLM 及 FLUX 类扩散模型。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/unslothai/unsloth" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/unslothai" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#22</span>
+                    <span class="project-title">Wan-Video/Wan2.2</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 21,676</span> | 
+                    <span>新增星标: 2,611 stars this month</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>大规模视频生成模型多不公开权重与代码，开发者难以在本地跑通或做二次开发。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>这是一个以开放形式发布的大规模视频生成模型项目，主语言为 Python，仓库提供模型和配套代码。它的定位是可供下载和复现的模型仓库，而不是封装好的成品应用。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">开放模型</strong>：大规模视频生成模型的权重与代码公开，可直接获取使用。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">Python 实现</strong>：主语言为 Python，便于接入现有的训练与推理流程。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/Wan-Video/Wan2.2" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/Wan-Video" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            <div class="project">
+                <div>
+                    <span class="rank-number">#23</span>
+                    <span class="project-title">sickn33/agentic-awesome-skills</span>
+                </div>
+                
+                <div class="project-stats">
+                    <span>总星标: 56,058</span> | 
+                    <span>新增星标: 5,614 stars this month</span>
+                     | <span>语言: Python</span>
+                </div>
+                
+                <div>
+                    <p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【项目背景】</strong>给 Claude Code、Codex、Cursor、Gemini CLI 加技能时，通用技能较难找到并复用；本项目提供现成技能库，解决代码 Agent 的能力复用问题。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【核心介绍】</strong>项目收录四千余个可复用的 AI agent 技能，通过 CLI、MCP 和插件三种方式接入上述代码 Agent。AAS Core 负责本地目录检索、由 agent 自行挑选技能，并在执行前预览计划。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;<strong style="color:#1a1a1a;">【关键特性】</strong></p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">技能目录</strong>：覆盖多款代码 Agent 的现成技能集合，可直接选用。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">目录发现与选择</strong>：AAS Core 在本地目录中检索技能，由 agent 自行挑选，并展示计划预览。</p><p class="project-content">&nbsp;&nbsp;&nbsp;&nbsp;- <strong style="color:#000;">三种接入方式</strong>：用 CLI、MCP 或插件方式挂载，已有工作流无需重写。</p>
+                </div>
+                
+                <div>
+                    <a href="https://github.com/sickn33/agentic-awesome-skills" class="project-link" target="_blank">查看项目详情 →</a>
+                     | <a href="https://github.com/sickn33" class="project-link" target="_blank">用户主页</a>
+                </div>
+            </div>
+            </div>
+            
+            <div style="text-align: center; margin: 30px 0;">
+                <a href="index.html" style="display: inline-block; padding: 10px 20px; background-color: var(--primary-color); color: white; text-decoration: none; border-radius: 4px; font-size: 16px;">← 返回历史日报首页</a>
+            </div>
+            
+            <!-- 回到顶部和底部按钮 -->
+            <div class="nav-button top-button" onclick="window.scrollTo({top: 0, behavior: 'smooth'});">↑</div>
+            <div class="nav-button bottom-button" onclick="window.scrollTo({top: document.body.scrollHeight, behavior: 'smooth'});">↓</div>
+            
+            <!-- 移动端底部导航栏 -->
+            <div class="mobile-nav">
+                <a href="#" class="mobile-nav-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'});">回到顶部</a>
+                <a href="#footer" class="mobile-nav-btn">跳到底部</a>
+            </div>
+            
+            <div class="footer" id="footer">
+                <p>© 2026 GitHub Trending 日报 | 数据来源于 GitHub Trending</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
